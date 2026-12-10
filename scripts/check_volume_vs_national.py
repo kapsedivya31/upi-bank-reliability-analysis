@@ -1,7 +1,12 @@
 import sqlite3
 import pandas as pd
+from pathlib import Path
+ROOT = Path(__file__).resolve().parent.parent   # the project1-upi folder
+RAW = ROOT / "data" / "raw"
+PROCESSED = ROOT / "data" / "processed"
+DB = PROCESSED / "upi.db"
 
-conn = sqlite3.connect("project1-upi/upi.db")
+conn = sqlite3.connect(DB)
 bank_perf = pd.read_sql("SELECT * FROM bank_perf", conn)
 national = pd.read_sql("SELECT * FROM national", conn).set_index("month")
 

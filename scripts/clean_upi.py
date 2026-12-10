@@ -1,9 +1,12 @@
 import glob, os, re, sqlite3
 import datetime as dt
 import pandas as pd
+from pathlib import Path
 
-RAW = "project1-upi/data/raw"
-OUT = "project1-upi/data/processed"
+ROOT = Path(__file__).resolve().parent.parent   # the project1-upi folder
+RAW = ROOT / "data" / "raw"
+OUT = ROOT / "data" / "processed"
+DB = OUT / "upi.db"
 os.makedirs(OUT, exist_ok=True)
 
 # Verified in the audit: NPCI printed the wrong month in the title.
@@ -137,7 +140,7 @@ national = clean_national()
 
 bank_perf.to_csv(f"{OUT}/bank_perf.csv", index=False)
 national.to_csv(f"{OUT}/national.csv", index=False)
-conn = sqlite3.connect("project1-upi/upi.db")
+conn = sqlite3.connect(DB)
 bank_perf.to_sql("bank_perf", conn, if_exists="replace", index=False)
 national.to_sql("national", conn, if_exists="replace", index=False)
 conn.close()
@@ -157,5 +160,5 @@ print("\nTop-50 remitter share of national volume:")
 print(cov.describe().round(3))
 
 names = bank_perf.groupby("bank")["month"].nunique().sort_values()
-names.to_csv("project1-upi/docs/bank_names_to_review.csv")
+names.to_csv(ROOT / "docs" / "bank_names_to_review.csv")
 print("\nDistinct bank names:", len(names))

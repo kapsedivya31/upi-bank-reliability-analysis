@@ -7,8 +7,7 @@ import pandas as pd
 
 ROOT = Path(__file__).resolve().parent.parent
 MAP = ROOT / "data" / "bank_name_map.csv"
-DB = next((p for p in [ROOT / "upi.db", ROOT / "data" / "upi.db",
-                       ROOT / "data" / "processed" / "upi.db"] if p.exists()), None)
+DB = ROOT / "data" / "processed" / "upi.db"
 KEEP = ["raw_name", "std_name", "successor_name", "is_bank", "bank_type"]
 
 def fail(msg):

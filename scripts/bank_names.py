@@ -1,12 +1,18 @@
 import os, re, sqlite3
 from difflib import get_close_matches
 import pandas as pd
+from pathlib import Path
 
-OUT = "project1-upi/data/bank_name_worksheet.csv"
+ROOT = Path(__file__).resolve().parent.parent   # the project1-upi folder
+RAW = ROOT / "data" / "raw"
+PROCESSED = ROOT / "data" / "processed"
+DB = PROCESSED / "upi.db"
+
+OUT = ROOT / "data" / "bank_name_worksheet.csv"
 if os.path.exists(OUT):
     raise SystemExit(f"{OUT} already exists. Rename or move it first so your hand-filled work is not overwritten.")
 
-conn = sqlite3.connect("project1-upi/upi.db")
+conn = sqlite3.connect(DB)
 bp = pd.read_sql("SELECT * FROM bank_perf", conn)
 conn.close()
 

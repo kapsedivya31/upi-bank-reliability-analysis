@@ -15,6 +15,11 @@ KNOWN_TITLE_TYPOS = {
     ("top50_remitter", "2026_08"): "2026_07",
 }
 
+from pathlib import Path
+ROOT = Path(__file__).resolve().parent.parent   # the project1-upi folder
+RAW = ROOT / "data" / "raw"
+PROCESSED = ROOT / "data" / "processed"
+DB = PROCESSED / "upi.db"
 
 def parse_month(cell):
     # Excel sometimes turns text like "Jul-25" into a real date (25 July)
@@ -52,7 +57,7 @@ def month_inside(folder, df):
 
 rows = []
 for folder in FOLDERS:
-    for f in sorted(glob.glob(f"project1-upi/data/raw/{folder}/*.*")):
+    for f in sorted(glob.glob(f"{RAW}/{folder}/*.*")):
         try:
             xl = pd.ExcelFile(f)
             df = xl.parse(xl.sheet_names[0], header=None)
@@ -73,7 +78,7 @@ audit["known_typo"] = [
     KNOWN_TITLE_TYPOS.get((fo, fi)) == mi
     for fo, fi, mi in zip(audit["folder"], audit["file"], audit["month_inside"])
 ]
-audit.to_csv("project1-upi/docs/file_audit.csv", index=False)
+audit.to_csv(ROOT / "docs" / "file_audit.csv", index=False)
 
 print("Files audited:", len(audit), "| per folder:", audit.groupby("folder").size().to_dict())
 
