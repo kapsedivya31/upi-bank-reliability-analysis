@@ -83,7 +83,8 @@ if len(src):
 out = out.drop(columns="raw_name")
 out.to_sql("bank_perf_std", con, if_exists="replace", index=False)
 con.close()
-print("Saved table bank_perf_std")
+out.to_csv(ROOT / "data" / "processed" / "bank_perf_std.csv", index=False)
+print("Saved table bank_perf_std and data/processed/bank_perf_std.csv")
 print("rows:", len(out), "| std_names:", out["std_name"].nunique(),
       "| successors:", out["successor_name"].nunique())
 print(out.groupby("is_bank")["std_name"].nunique())
