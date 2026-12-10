@@ -1,0 +1,73 @@
+folder,file,month_inside,n_rows,n_cols,header,known_typo
+top50_remitter,2024_11,2024_11,52,8,Sr. No. | upi_remitter_banks | Total Volume (In Mn) | Approved % | BD % | TD% | Total Debit Reversal Count (In Mn) | Debit Reversal Success %,False
+top50_remitter,2024_12,2024_12,52,8,Sr. No. | upi_remitter_banks | Total Volume (In Mn) | Approved % | BD % | TD% | Total Debit Reversal Count (In Mn) | Debit Reversal Success %,False
+top50_remitter,2025_01,2025_01,52,8,Sr. No. | UPI Remitter Banks | Total Volume (In Mn) | Approved % | BD % | TD% | Total Debit Reversal Count (In Mn) | Debit Reversal Success %,False
+top50_remitter,2025_02,2025_02,52,8,Sr. No. | UPI Remitter Banks | Total Volume (In Mn) | Approved % | BD % | TD% | Total Debit Reversal Count (In Mn) | Debit Reversal Success %,False
+top50_remitter,2025_03,2025_03,52,8,Sr_No | upi_remitter_banks | Total Volume (In Mn) | Approved % | BD % | TD% | Total Debit Reversal Count (In Mn) | Debit Reversal Success %,False
+top50_remitter,2025_04,2025_04,52,8,SrNo | upi_remitter_banks | Total Volume (In Mn) | Approved % | BD % | TD% | Total Debit Reversal Count (In Mn) | Debit Reversal Success %,False
+top50_remitter,2025_05,2025_05,52,8,SrNo | upi_remitter_banks | Total Volume (In Mn) | Approved % | BD % | TD% | Total Debit Reversal Count (In Mn) | Debit Reversal Success %,False
+top50_remitter,2025_06,2025_06,52,8,Sr. No. | UPI Remitter Members | Total Volume (In Mn) | Approved % | BD % | TD% | Total Debit Reversal Count (In Mn) | Debit Reversal Success %,False
+top50_remitter,2025_07,2025_07,52,8,Sr. No. | UPI Remitter Banks | Total Volume (In Mn) | Approved % | BD % | TD% | Total Debit Reversal Count (In Mn) | Debit Reversal Success %,False
+top50_remitter,2025_08,2025_08,52,8,SrNo | upi_remitter_banks | Total Volume (In Mn) | Approved % | BD % | TD% | Total Debit Reversal Count (In Mn) | Debit Reversal Success %,False
+top50_remitter,2025_09,2025_09,52,8,SrNo | upi_remitter_banks | Total Volume (In Mn) | Approved % | BD % | TD% | Total Debit Reversal Count (In Mn) | Debit Reversal Success %,False
+top50_remitter,2025_10,2025_10,52,8,Sr. No. | upi_remitter_banks | Total Volume (In Mn) | Approved % | BD % | TD% | Total Debit Reversal Count (In Mn) | Debit Reversal Success %,False
+top50_remitter,2025_11,2025_11,52,8,Sr. No. | upi_remitter_banks | Total Volume (In Mn) | Approved % | BD % | TD% | Total Debit Reversal Count (In Mn) | Debit Reversal Success %,False
+top50_remitter,2025_12,2025_12,52,8,Sr. No. | upi_remitter_banks | Total Volume (In Mn) | Approved % | BD % | TD% | Total Debit Reversal Count (In Mn) | Debit Reversal Success %,False
+top50_remitter,2026_01,2026_01,52,8,Sr. No. | UPI Remitter Banks | Total Volume (In Mn) | Approved % | BD % | TD% | Total Debit Reversal Count (In Mn) | Debit Reversal Success %,False
+top50_remitter,2026_02,2026_02,52,8,Sr. No. | UPI Remitter Banks | Total Volume (In Mn) | Approved % | BD % | TD% | Total Debit Reversal Count (In Mn) | Debit Reversal Success %,False
+top50_remitter,2026_03,2026_03,52,8,Sr. No. | UPI Remitter Banks | Total Volume (In Mn) | Approved % | BD % | TD% | Total Debit Reversal Count (In Mn) | Debit Reversal Success %,False
+top50_remitter,2026_04,2026_04,52,8,Sr. No. | UPI Remitter Banks | Total Volume (In Mn) | Approved % | BD % | TD% | Total Debit Reversal Count (In Mn) | Debit Reversal Success %,False
+top50_remitter,2026_05,2026_05,52,8,Sr. No. | UPI Remitter Banks | Total Volume (In Mn) | Approved % | BD % | TD% | Total Debit Reversal Count (In Mn) | Debit Reversal Success %,False
+top50_remitter,2026_06,2026_06,52,8,Sr. No. | UPI Remitter Banks | Total Volume (In Mn) | Approved % | BD % | TD% | Total Debit Reversal Count (In Mn) | Debit Reversal Success %,False
+top50_remitter,2026_07,2026_07,52,8,Sr. No. | UPI Remitter Banks | Total Volume (In Mn) | Approved % | BD % | TD% | Total Debit Reversal Count (In Mn) | Debit Reversal Success %,False
+top50_remitter,2026_08,2026_07,52,8,Sr. No. | UPI Remitter Banks | Total Volume (In Mn) | Approved % | BD % | TD% | Total Debit Reversal Count (In Mn) | Debit Reversal Success %,True
+top50_remitter,2026_09,2026_09,52,10,Sr. No. | UPI Remitter Banks | Total Volume (In Mn) | Approved % | BD % | TD% | Total Debit Reversal Count (In Mn) | Debit Reversal Success % | UDIR Auto Update SR% | UDIR Refund SR%,False
+top50_remitter,2026_10,2026_10,52,10,Sr. No. | UPI Remitter Banks | Total Volume (In Mn) | Approved % | BD % | TD% | Total Debit Reversal Count (In Mn) | Debit Reversal Success % | UDIR Auto Update SR% | UDIR Refund SR%,False
+top50_beneficiary,2024_11,2024_11,52,7,Sr.No. | UPI Beneficiary Banks | Total Volume (In Mn) | Approved % | BD% | TD% | Deemed Approved %,False
+top50_beneficiary,2024_12,2024_12,52,7,Sr.No. | UPI Beneficiary Banks | Total Volume (In Mn) | Approved % | BD% | TD% | Deemed Approved %,False
+top50_beneficiary,2025_01,2025_01,52,7,Sr.No. | UPI Beneficiary Banks | Total Volume (In Mn) | Approved % | BD% | TD% | Deemed Approved %,False
+top50_beneficiary,2025_02,2025_01,52,7,Sr.No. | UPI Beneficiary Banks | Total Volume (In Mn) | Approved % | BD% | TD% | Deemed Approved %,True
+top50_beneficiary,2025_03,2025_03,52,7,Sr No. | UPI Beneficiary  banks | Total Volume (In Mn) | Approved % | BD% | TD% | Deemed Approved %,False
+top50_beneficiary,2025_04,2025_04,52,7,Sr No. | UPI Beneficiary  banks | Total Volume (In Mn) | Approved % | BD% | TD% | Deemed Approved %,False
+top50_beneficiary,2025_05,2025_04,52,7,Sr No. | UPI Beneficiary  banks | Total Volume (In Mn) | Approved % | BD% | TD% | Deemed Approved %,True
+top50_beneficiary,2025_06,2024_06,52,7,Sr.No. | UPI Beneficiary Banks | Total Volume (In Mn) | Approved % | BD% | TD% | Deemed Approved %,True
+top50_beneficiary,2025_07,2024_12,52,7,Sr.No. | UPI Beneficiary Banks | Total Volume (In Mn) | Approved % | BD% | TD% | Deemed Approved %,True
+top50_beneficiary,2025_08,2025_08,52,7,Sr.No. | UPI Beneficiary Banks | Total Volume (In Mn) | Approved % | BD% | TD% | Deemed Approved %,False
+top50_beneficiary,2025_09,2025_09,52,7,Sr.No. | UPI Beneficiary Banks | Total Volume (In Mn) | Approved % | BD% | TD% | Deemed Approved %,False
+top50_beneficiary,2025_10,2025_10,52,7,Sr.No. | UPI Beneficiary Banks | Total Volume (In Mn) | Approved % | BD% | TD% | Deemed Approved %,False
+top50_beneficiary,2025_11,2025_11,52,7,Sr.No. | UPI Beneficiary Banks | Total Volume (In Mn) | Approved % | BD% | TD% | Deemed Approved %,False
+top50_beneficiary,2025_12,2025_12,52,7,Sr.No. | UPI Beneficiary Banks | Total Volume (In Mn) | Approved % | BD% | TD% | Deemed Approved %,False
+top50_beneficiary,2026_01,2026_01,52,7,Sr.No. | UPI Beneficiary Banks | Total Volume (In Mn) | Approved % | BD% | TD% | Deemed Approved %,False
+top50_beneficiary,2026_02,2026_02,52,7,Sr.No. | UPI Beneficiary Banks | Total Volume (In Mn) | Approved % | BD% | TD% | Deemed Approved %,False
+top50_beneficiary,2026_03,2026_03,52,7,Sr.No. | UPI Beneficiary Banks | Total Volume (In Mn) | Approved % | BD% | TD% | Deemed Approved %,False
+top50_beneficiary,2026_04,2026_04,52,7,Sr.No. | UPI Beneficiary Banks | Total Volume (In Mn) | Approved % | BD% | TD% | Deemed Approved %,False
+top50_beneficiary,2026_05,2026_05,52,7,Sr.No. | UPI Beneficiary Banks | Total Volume (In Mn) | Approved % | BD% | TD% | Deemed Approved %,False
+top50_beneficiary,2026_06,2026_06,52,7,Sr.No. | UPI Beneficiary Banks | Total Volume (In Mn) | Approved % | BD% | TD% | Deemed Approved %,False
+top50_beneficiary,2026_07,2026_07,52,7,Sr.No. | UPI Beneficiary Banks | Total Volume (In Mn) | Approved % | BD% | TD% | Deemed Approved %,False
+top50_beneficiary,2026_08,2026_07,52,7,Sr.No. | UPI Beneficiary Banks | Total Volume (In Mn) | Approved % | BD% | TD% | Deemed Approved %,True
+top50_beneficiary,2026_09,2026_09,52,8,Sr.No. | UPI Beneficiary Banks | Total Volume (In Mn) | Approved % | BD% | TD% | Deemed Approved % | UDIR Auto Update SR%,False
+top50_beneficiary,2026_10,2026_10,52,10,Sr.No. | UPI Beneficiary Banks | Total Volume (In Mn) | Approved % | BD% | TD% | Deemed Approved % | UDIR Auto Update SR% | nan | nan,False
+p2p_p2m,2024_11,2024_11,4,7,Month | Total | nan | P2P | nan | P2M | nan,False
+p2p_p2m,2024_12,2024_12,4,7,Month | Total | nan | P2P | nan | P2M | nan,False
+p2p_p2m,2025_01,2025_01,4,7,Month | Total | nan | P2P | nan | P2M | nan,False
+p2p_p2m,2025_02,2025_02,4,7,Month | Total | nan | P2P | nan | P2M | nan,False
+p2p_p2m,2025_03,2025_03,4,7,Month | Total | nan | P2P | nan | P2M | nan,False
+p2p_p2m,2025_04,2025_04,4,7,Month | Total | nan | P2P | nan | P2M | nan,False
+p2p_p2m,2025_05,2025_05,4,7,Month | Total | nan | P2P | nan | P2M | nan,False
+p2p_p2m,2025_06,2025_06,4,7,Month | Total | nan | P2P | nan | P2M | nan,False
+p2p_p2m,2025_07,2025_07,4,7,Month | Total | nan | P2P | nan | P2M | nan,False
+p2p_p2m,2025_08,2025_08,4,7,Month | Total | nan | P2P | nan | P2M | nan,False
+p2p_p2m,2025_09,2025_09,4,7,Month | Total | nan | P2P | nan | P2M | nan,False
+p2p_p2m,2025_10,2025_10,4,7,Month | Total | nan | P2P | nan | P2M | nan,False
+p2p_p2m,2025_11,2025_11,4,7,Month | Total | nan | P2P | nan | P2M | nan,False
+p2p_p2m,2025_12,2025_12,4,7,Month | Total | nan | P2P | nan | P2M | nan,False
+p2p_p2m,2026_01,2026_01,4,7,Month | Total | nan | P2P | nan | P2M | nan,False
+p2p_p2m,2026_02,2026_02,4,7,Month | Total | nan | P2P | nan | P2M | nan,False
+p2p_p2m,2026_03,2026_03,4,7,Month | Total | nan | P2P | nan | P2M | nan,False
+p2p_p2m,2026_04,2026_04,4,7,Month | Total | nan | P2P | nan | P2M | nan,False
+p2p_p2m,2026_05,2026_05,4,7,Month | Total | nan | P2P | nan | P2M | nan,False
+p2p_p2m,2026_06,2026_06,4,7,Month | Total | nan | P2P | nan | P2M | nan,False
+p2p_p2m,2026_07,2026_07,4,7,Month | Total | nan | P2P | nan | P2M | nan,False
+p2p_p2m,2026_08,2026_08,4,7,Month | Total | nan | P2P | nan | P2M | nan,False
+p2p_p2m,2026_09,2026_09,4,7,Month | Total | nan | P2P | nan | P2M | nan,False
+p2p_p2m,2026_10,2026_10,4,7,Month | Total | nan | P2P | nan | P2M | nan,False

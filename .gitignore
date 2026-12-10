@@ -1,0 +1,28 @@
+# Database (rebuilt by scripts/clean_upi.py)
+sql/upi.db
+*.db
+
+# Raw NPCI downloads (public data; the README explains how to download them)
+data/raw/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Excel lock files
+~$*
+
+# Scratch work and notebooks
+scratch/
+.ipynb_checkpoints/
+
+# Secrets and OS/editor files
+.env
+.DS_Store
+Thumbs.db
+.vscode/
+
+# Personal notes (keep private)
+LEARNING_LOG.md
+PROGRESS.md
