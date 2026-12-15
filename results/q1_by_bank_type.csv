@@ -1,0 +1,8 @@
+bank_type,banks,volume_mn,failed_td_mn,td_rate_pct,share_of_failures_pct,share_of_volume_pct
+Regional Rural,8,3965.0,94.9,2.393,10.9,1.6
+Payments Bank,5,20531.0,108.8,0.53,12.6,8.1
+Small Finance,5,2751.0,12.0,0.437,1.4,1.1
+Co-operative,1,370.0,1.5,0.415,0.2,0.1
+Public Sector,12,153103.0,558.6,0.365,64.4,60.8
+Foreign,2,504.0,1.4,0.271,0.2,0.2
+Private,17,70729.0,89.6,0.127,10.3,28.1
