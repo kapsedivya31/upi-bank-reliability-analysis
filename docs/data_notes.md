@@ -165,3 +165,48 @@ Definitions are quoted from NPCI, lightly formatted.
   and 0.175%). Those side-months have 49 distinct banks.
 - Oddity: the first row of each month shares debit reversal 0.29 / 88.41%. Not used in
   Q1-Q4, left as is.
+
+## Grain of `bank_perf_std` (checked 2026-12-10)
+`bank_perf_std` (in `upi.db` and `data/processed/bank_perf_std.csv`) is **one row per raw NPCI row**, not one row
+per bank per month. 2,400 rows; unique by (side, month, std_name): 2,398; unique by (side, month,
+successor_name): 2,394.
+
+| Case | Rows | Reason |
+|---|---|---|
+| Slice Small Finance Bank, remitter 2026_03 and 2026_06 | 2 rows, same `std_name` | NPCI lists the bank twice (see section above) |
+| Andhra Pradesh Grameena Bank, 2024_11 and 2024_12, both sides | 2 rows, different `std_name` (AP Grameena Vikas, Andhra Pragathi), same `successor_name` | two separate banks before the 1 May 2025 RRB merger (see `bank_decisions.md`) |
+
+**Rule for every query:**
+- Before ranking or comparing, `GROUP BY side, month, <std_name or successor_name>`.
+- `volume_mn`: `SUM`.
+- `approved_pct`, `bd_pct`, `td_pct`: volume-weighted, i.e. `SUM(volume_mn * td_pct) / SUM(volume_mn)`.
+  This equals "failed count summed, then divided by total volume". Never `AVG(td_pct)`, because that
+  gives a small line the same weight as a large one.
+- Check the result: the row count after grouping must equal the unique count above (2,398 or 2,394).
+- Andhra 2024_11/12 grouped by `successor_name` is a pro-forma figure for two banks that were not yet
+  merged. Label it as such and do not use it to claim growth across the merger.
+
+
+## Coverage check against national volume (Step E)
+
+**Method.** For each month, top-50 remitter volume (all members, and banks only with
+is_bank = 'Y') divided by national volume. SQL: sql/step_e_coverage.sql.
+
+**View test.** bank_month for Slice Small Finance Bank: 2026_03 = 136.99 Mn, 0.550 Mn
+failed, 0.402%; 2026_06 = 155.82 Mn, 0.239 Mn failed, 0.153%. Matches the hand
+calculation (sum counts, then divide; averaging the two rows would give 0.405% and 0.175%).
+
+**Results (measured).**
+- Coverage, all members: 103.5% to 109.6% (24 months).
+- Coverage, banks only: 102.9% to 108.5%.
+- Gap between the two (non-banks): 0.4 to 1.5 points, average about 0.8. Largest in
+  2025_09, when three credit-card lines appeared in addition to Tri O Tech.
+
+**Interpretation (inferred, not confirmed by NPCI).**
+- Coverage is above 100% because top-50 volume counts attempts while national volume
+  appears to count successful transactions.
+- Coverage drifts up from about 103% to about 108%, consistent with a falling approved share.
+- Non-banks explain under 1.5 points of the gap, so they are not the cause.
+
+**Decision.** Bank rankings use is_bank = 'Y'. Non-bank members are kept in the
+database and excluded from bank-level results.
