@@ -1,0 +1,31 @@
+analysis,group_a,group_b,n_a,n_b,p_raw,rank_biserial,p_holm
+main: FY2025-26 pooled rate,Private,Regional Rural,17,8,1.8491551672329704e-06,-1.0,1.8491551672329705e-05
+main: FY2025-26 pooled rate,Public Sector,Regional Rural,12,8,1.5876796062554575e-05,-1.0,0.0001428911645629912
+main: FY2025-26 pooled rate,Regional Rural,Small Finance,8,5,0.001554001554001554,1.0,0.012432012432012432
+main: FY2025-26 pooled rate,Regional Rural,Payments Bank,8,5,0.006216006216006216,0.8999999999999999,0.04351204351204351
+main: FY2025-26 pooled rate,Private,Payments Bank,17,5,0.011392116655274549,-0.7411764705882353,0.06835269993164729
+main: FY2025-26 pooled rate,Payments Bank,Small Finance,5,5,0.09523809523809523,0.6799999999999999,0.47619047619047616
+main: FY2025-26 pooled rate,Public Sector,Payments Bank,12,5,0.10374919198448611,-0.5333333333333333,0.47619047619047616
+main: FY2025-26 pooled rate,Private,Public Sector,17,12,0.1630630546970976,-0.3137254901960784,0.48918916409129276
+main: FY2025-26 pooled rate,Private,Small Finance,17,5,0.24880382775119617,-0.3647058823529412,0.49760765550239233
+main: FY2025-26 pooled rate,Public Sector,Small Finance,12,5,0.8787976729153197,0.06666666666666665,0.8787976729153197
+robustness: without UP Gramin,Private,Regional Rural,17,7,5.778609897603032e-06,-1.0,5.7786098976030326e-05
+robustness: without UP Gramin,Public Sector,Regional Rural,12,7,3.9691990156386444e-05,-1.0,0.000357227911407478
+robustness: without UP Gramin,Regional Rural,Small Finance,7,5,0.0025252525252525255,1.0,0.020202020202020204
+robustness: without UP Gramin,Regional Rural,Payments Bank,7,5,0.010101010101010102,0.8857142857142857,0.07070707070707072
+robustness: without UP Gramin,Private,Payments Bank,17,5,0.011392116655274549,-0.7411764705882353,0.07070707070707072
+robustness: without UP Gramin,Payments Bank,Small Finance,5,5,0.09523809523809523,0.6799999999999999,0.47619047619047616
+robustness: without UP Gramin,Public Sector,Payments Bank,12,5,0.10374919198448611,-0.5333333333333333,0.47619047619047616
+robustness: without UP Gramin,Private,Public Sector,17,12,0.1630630546970976,-0.3137254901960784,0.48918916409129276
+robustness: without UP Gramin,Private,Small Finance,17,5,0.24880382775119617,-0.3647058823529412,0.49760765550239233
+robustness: without UP Gramin,Public Sector,Small Finance,12,5,0.8787976729153197,0.06666666666666665,0.8787976729153197
+robustness: Oct-Mar rate only,Private,Regional Rural,17,8,8.389901850363484e-05,-1.0,0.0008389901850363484
+robustness: Oct-Mar rate only,Public Sector,Regional Rural,12,8,0.00019052155275065493,-0.9166666666666666,0.0017146939747558943
+robustness: Oct-Mar rate only,Regional Rural,Small Finance,8,5,0.001554001554001554,1.0,0.012432012432012432
+robustness: Oct-Mar rate only,Private,Payments Bank,17,5,0.007709853177470418,-0.8117647058823529,0.053968972242292926
+robustness: Oct-Mar rate only,Public Sector,Payments Bank,12,5,0.0636716224951519,-0.6,0.3820297349709114
+robustness: Oct-Mar rate only,Private,Public Sector,17,12,0.07287846732268036,-0.4019607843137255,0.3820297349709114
+robustness: Oct-Mar rate only,Regional Rural,Payments Bank,8,5,0.12742812742812742,0.55,0.5097125097125097
+robustness: Oct-Mar rate only,Payments Bank,Small Finance,5,5,0.15079365079365079,0.6000000000000001,0.5097125097125097
+robustness: Oct-Mar rate only,Private,Small Finance,17,5,0.2725737085390485,-0.3411764705882353,0.545147417078097
+robustness: Oct-Mar rate only,Public Sector,Small Finance,12,5,1.0,0.0,1.0

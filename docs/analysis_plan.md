@@ -40,3 +40,43 @@ Which banks have the most technical failures, and which large banks have the hig
 **One-line answer.**
 - In FY2025-26, State Bank of India had the most technical failures (31.6% of all, on 25.8% of volume). Among the 20 largest banks, the consistently highest failure rates were at Fino Payments Bank, Central Bank of India, India Post Payments Bank and Indian Overseas Bank (about 0.5 to 0.8% in both halves of the year, more than 10 times HDFC's 0.04%), while Bank of India's 1.0% came mostly from a bad first half.
 
+## Q2 Plan
+
+### Question
+Do bank types differ in technical failure rate, or is it noise?
+
+### Unit
+One bank (its yearly rate from Q1).
+
+### Groups
+- Private (17)
+- Public Sector (12)
+- Regional Rural (8)
+- Payments Bank (5)
+- Small Finance (5)
+- Foreign (2) and Co-operative (1) are too small to test, so describe them only.
+
+### Tests
+- **Kruskal-Wallis** ("does type matter at all?")
+- Then pairwise **Mann-Whitney** with **Holm correction**.
+- Report medians, not means, plus effect sizes.
+
+### Why not a t-test
+The rates are skewed and the groups are small.
+
+### Robustness
+- Repeat without UP Gramin.
+- Repeat using the Oct to Mar rate only.
+
+### Size check
+Do bigger banks fail less? This is correlation, not causation.
+
+**Q2 result (measured, FY2025-26, remitter, 47 banks in 5 types).**
+- Bank type matters: Kruskal-Wallis p=0.00006, effect size epsilon^2=0.54 (large).
+- Regional Rural (median 1.82%) is higher than Private (0.17%), Public (0.31%) and
+  Small Finance (0.29%); Holm-adjusted p<0.02 in all three runs (full year, without UP Gramin, Oct-Mar only).
+- Not robust: Rural vs Payments Bank. Borderline: Payments vs Private (p_holm 0.054-0.07).
+- Private vs Public is NOT significantly different at bank level (p_holm 0.49), although
+  pooled rates differ (0.127% vs 0.365%); pooled rates are dominated by a few very large, reliable banks.
+- Larger banks tend to fail less (Spearman rho=-0.52; within Private rho=-0.72). Correlation only.
+- Limits: 1 year, small groups, TD includes NPCI-side issues.
