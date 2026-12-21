@@ -1,0 +1,961 @@
+month,successor_name,bank_type,volume_mn,failed_td_mn
+2024_11,AU Small Finance Bank,Small Finance,70.55,0.1411
+2024_11,Airtel Payments Bank,Payments Bank,471.39,4.383927
+2024_11,Axis Bank,Private,764.59,0.076459
+2024_11,Bandhan Bank,Private,70.96,1.09988
+2024_11,Bank of Baroda,Public Sector,1035.67,0.414268
+2024_11,Bank of India,Public Sector,497.26,8.20479
+2024_11,Bank of Maharashtra,Public Sector,167.64,0.25146
+2024_11,Canara Bank,Public Sector,760.29,3.269247
+2024_11,Central Bank of India,Public Sector,223.46,2.391022
+2024_11,City Union Bank,Private,44.74,0.071584
+2024_11,DBS Bank India,Foreign,28.24,0.124256
+2024_11,ESAF Small Finance Bank,Small Finance,27.19,0.029909
+2024_11,Federal Bank,Private,230.2,0.43738
+2024_11,Fino Payments Bank,Payments Bank,161.47,0.193764
+2024_11,HDFC Bank,Private,1305.92,1.175328
+2024_11,ICICI Bank,Private,651.55,1.17279
+2024_11,IDBI Bank,Private,171.56,0.274496
+2024_11,IDFC First Bank,Private,93.14,0.18628
+2024_11,India Post Payments Bank,Payments Bank,410.33,6.483214
+2024_11,Indian Bank,Public Sector,484.6,0.82382
+2024_11,Indian Overseas Bank,Public Sector,232.93,0.512446
+2024_11,IndusInd Bank,Private,172.82,0.501178
+2024_11,Jammu & Kashmir Bank,Private,76.44,3.279276
+2024_11,Jio Payments Bank,Payments Bank,28.8,0.35712
+2024_11,Karnataka Bank,Private,122.37,1.235937
+2024_11,Karnataka Grameena Bank,Regional Rural,30.31,1.033571
+2024_11,Karur Vysya Bank,Private,76.29,0.144951
+2024_11,Kerala Gramin Bank,Regional Rural,39.89,2.349521
+2024_11,Kotak Mahindra Bank,Private,804.07,1.849361
+2024_11,Maharashtra Gramin Bank,Regional Rural,25.8,0.28122
+2024_11,NSDL Payments Bank,Payments Bank,24.28,0.318068
+2024_11,Punjab National Bank,Public Sector,881.89,0.88189
+2024_11,Punjab and Sind Bank,Public Sector,45.44,0.04544
+2024_11,Rajasthan Gramin Bank,Regional Rural,26.47,0.598222
+2024_11,Saraswat Co-operative Bank,Co-operative,25.49,0.035686
+2024_11,South Indian Bank,Private,62.85,0.043995
+2024_11,State Bank of India,Public Sector,4182.13,23.838141
+2024_11,UCO Bank,Public Sector,206.37,0.20637
+2024_11,Union Bank of India,Public Sector,990.08,2.277184
+2024_11,Yes Bank,Private,155.3,0.6212
+2024_12,AU Small Finance Bank,Small Finance,74.62,0.238784
+2024_12,Airtel Payments Bank,Payments Bank,521.02,0.937836
+2024_12,Axis Bank,Private,810.01,0.243003
+2024_12,Bandhan Bank,Private,76.61,1.792674
+2024_12,Bank of Baroda,Public Sector,1125.93,1.12593
+2024_12,Bank of India,Public Sector,540.44,0.594484
+2024_12,Bank of Maharashtra,Public Sector,188.42,0.904416
+2024_12,Canara Bank,Public Sector,818.65,5.56682
+2024_12,Central Bank of India,Public Sector,244.52,1.051436
+2024_12,City Union Bank,Private,48.89,0.063557
+2024_12,DBS Bank India,Foreign,30.61,0.03061
+2024_12,ESAF Small Finance Bank,Small Finance,29.55,0.008865
+2024_12,Federal Bank,Private,245.26,0.147156
+2024_12,Fino Payments Bank,Payments Bank,175.75,0.1406
+2024_12,HDFC Bank,Private,1403.46,1.263114
+2024_12,ICICI Bank,Private,700.67,0.770737
+2024_12,IDBI Bank,Private,186.2,0.48412
+2024_12,IDFC First Bank,Private,100.59,0.030177
+2024_12,India Post Payments Bank,Payments Bank,459.83,19.404826
+2024_12,Indian Bank,Public Sector,524.93,0.682409
+2024_12,Indian Overseas Bank,Public Sector,257.21,1.671865
+2024_12,IndusInd Bank,Private,185.78,0.334404
+2024_12,Jammu & Kashmir Bank,Private,81.64,3.175796
+2024_12,Jio Payments Bank,Payments Bank,33.99,0.282117
+2024_12,Karnataka Bank,Private,132.76,0.106208
+2024_12,Karnataka Grameena Bank,Regional Rural,32.82,1.430952
+2024_12,Karur Vysya Bank,Private,83.14,0.324246
+2024_12,Kerala Gramin Bank,Regional Rural,41.21,2.039895
+2024_12,Kotak Mahindra Bank,Private,872.07,0.436035
+2024_12,Maharashtra Gramin Bank,Regional Rural,29.54,0.895062
+2024_12,NSDL Payments Bank,Payments Bank,28.19,0.39466
+2024_12,Punjab National Bank,Public Sector,954.15,8.682765
+2024_12,Punjab and Sind Bank,Public Sector,49.27,0.113321
+2024_12,Rajasthan Gramin Bank,Regional Rural,29.43,0.526797
+2024_12,Saraswat Co-operative Bank,Co-operative,28.07,0.103859
+2024_12,South Indian Bank,Private,66.9,0.06021
+2024_12,State Bank of India,Public Sector,4540.13,21.792624
+2024_12,UCO Bank,Public Sector,225.35,0.27042
+2024_12,Union Bank of India,Public Sector,1070.69,1.391897
+2024_12,Yes Bank,Private,167.84,0.621008
+2025_01,AU Small Finance Bank,Small Finance,69.84,0.80316
+2025_01,Airtel Payments Bank,Payments Bank,553.22,2.48949
+2025_01,Axis Bank,Private,821.68,0.164336
+2025_01,Bandhan Bank,Private,78.53,1.578453
+2025_01,Bank of Baroda,Public Sector,1159.99,3.247972
+2025_01,Bank of India,Public Sector,556.22,2.058014
+2025_01,Bank of Maharashtra,Public Sector,194.89,0.175401
+2025_01,Canara Bank,Public Sector,835.68,3.092016
+2025_01,Central Bank of India,Public Sector,246.28,2.09338
+2025_01,City Union Bank,Private,49.76,0.079616
+2025_01,DBS Bank India,Foreign,30.85,0.021595
+2025_01,ESAF Small Finance Bank,Small Finance,30.15,0.093465
+2025_01,Federal Bank,Private,250.01,0.600024
+2025_01,Fino Payments Bank,Payments Bank,185.4,0.25956
+2025_01,HDFC Bank,Private,1419.33,1.135464
+2025_01,ICICI Bank,Private,692.71,0.415626
+2025_01,IDBI Bank,Private,188.22,0.47055
+2025_01,IDFC First Bank,Private,104.47,0.031341
+2025_01,India Post Payments Bank,Payments Bank,496.43,7.496093
+2025_01,Indian Bank,Public Sector,539.83,0.323898
+2025_01,Indian Overseas Bank,Public Sector,264.2,0.81902
+2025_01,IndusInd Bank,Private,191.69,0.364211
+2025_01,Jammu & Kashmir Bank,Private,82.35,0.172935
+2025_01,Jio Payments Bank,Payments Bank,38.84,0.633092
+2025_01,Karnataka Bank,Private,136.62,0.191268
+2025_01,Karnataka Grameena Bank,Regional Rural,33.43,1.490978
+2025_01,Karur Vysya Bank,Private,84.1,0.28594
+2025_01,Kerala Gramin Bank,Regional Rural,41.85,0.422685
+2025_01,Kotak Mahindra Bank,Private,889.41,0.533646
+2025_01,Maharashtra Gramin Bank,Regional Rural,31.62,0.534378
+2025_01,NSDL Payments Bank,Payments Bank,29.28,1.464
+2025_01,Punjab National Bank,Public Sector,976.62,1.269606
+2025_01,Punjab and Sind Bank,Public Sector,50.26,0.140728
+2025_01,Rajasthan Gramin Bank,Regional Rural,31.82,1.727826
+2025_01,Saraswat Co-operative Bank,Co-operative,28.32,0.096288
+2025_01,South Indian Bank,Private,67.76,0.176176
+2025_01,State Bank of India,Public Sector,4664.49,39.181716
+2025_01,UCO Bank,Public Sector,231.83,0.370928
+2025_01,Union Bank of India,Public Sector,1086.26,7.386568
+2025_01,Yes Bank,Private,168.5,0.32015
+2025_02,AU Small Finance Bank,Small Finance,67.04,0.288272
+2025_02,Airtel Payments Bank,Payments Bank,494.58,11.919378
+2025_02,Axis Bank,Private,774.8,0.15496
+2025_02,Bandhan Bank,Private,74.75,1.532375
+2025_02,Bank of Baroda,Public Sector,1107.47,0.664482
+2025_02,Bank of India,Public Sector,524.43,4.352769
+2025_02,Bank of Maharashtra,Public Sector,183.07,0.91535
+2025_02,Canara Bank,Public Sector,799.21,3.516524
+2025_02,Central Bank of India,Public Sector,234.96,1.221792
+2025_02,City Union Bank,Private,48.24,0.062712
+2025_02,DBS Bank India,Foreign,28.75,0.014375
+2025_02,ESAF Small Finance Bank,Small Finance,28.79,0.452003
+2025_02,Federal Bank,Private,234.23,0.327922
+2025_02,Fino Payments Bank,Payments Bank,182.03,0.400466
+2025_02,HDFC Bank,Private,1335.84,0.801504
+2025_02,ICICI Bank,Private,646.14,0.387684
+2025_02,IDBI Bank,Private,177.38,0.603092
+2025_02,IDFC First Bank,Private,99.48,0.019896
+2025_02,India Post Payments Bank,Payments Bank,488.27,5.517451
+2025_02,Indian Bank,Public Sector,517.21,0.258605
+2025_02,Indian Overseas Bank,Public Sector,257.53,0.489307
+2025_02,IndusInd Bank,Private,180.68,0.668516
+2025_02,Jammu & Kashmir Bank,Private,80.46,1.898856
+2025_02,Jio Payments Bank,Payments Bank,39.6,0.24552
+2025_02,Karnataka Bank,Private,127.01,0.596947
+2025_02,Karnataka Grameena Bank,Regional Rural,31.05,0.40986
+2025_02,Karur Vysya Bank,Private,80.65,0.27421
+2025_02,Kerala Gramin Bank,Regional Rural,39.96,0.251748
+2025_02,Kotak Mahindra Bank,Private,838.1,1.59239
+2025_02,Maharashtra Gramin Bank,Regional Rural,30.5,0.61305
+2025_02,NSDL Payments Bank,Payments Bank,30.8,4.83868
+2025_02,Punjab National Bank,Public Sector,925.01,1.295014
+2025_02,Punjab and Sind Bank,Public Sector,48.34,0.285206
+2025_02,Rajasthan Gramin Bank,Regional Rural,30.74,1.718366
+2025_02,Saraswat Co-operative Bank,Co-operative,26.38,0.160918
+2025_02,South Indian Bank,Private,63.83,0.38298
+2025_02,State Bank of India,Public Sector,4400.89,14.963026
+2025_02,UCO Bank,Public Sector,222.51,0.845538
+2025_02,Union Bank of India,Public Sector,1035.24,2.277528
+2025_02,Yes Bank,Private,150.13,0.345299
+2025_03,AU Small Finance Bank,Small Finance,75.73,0.0
+2025_03,Airtel Payments Bank,Payments Bank,569.69,1.766039
+2025_03,Axis Bank,Private,883.53,0.265059
+2025_03,Bandhan Bank,Private,82.99,2.058152
+2025_03,Bank of Baroda,Public Sector,1270.6,0.38118
+2025_03,Bank of India,Public Sector,595.31,3.452798
+2025_03,Bank of Maharashtra,Public Sector,208.61,0.354637
+2025_03,Canara Bank,Public Sector,901.11,1.171443
+2025_03,Central Bank of India,Public Sector,266.98,0.80094
+2025_03,City Union Bank,Private,54.12,0.064944
+2025_03,DBS Bank India,Foreign,32.09,0.003209
+2025_03,ESAF Small Finance Bank,Small Finance,31.85,1.35681
+2025_03,Federal Bank,Private,256.34,0.12817
+2025_03,Fino Payments Bank,Payments Bank,214.85,0.451185
+2025_03,HDFC Bank,Private,1513.14,0.302628
+2025_03,ICICI Bank,Private,730.29,0.949377
+2025_03,IDBI Bank,Private,200.78,0.020078
+2025_03,IDFC First Bank,Private,112.68,0.0
+2025_03,India Post Payments Bank,Payments Bank,570.54,1.882782
+2025_03,Indian Bank,Public Sector,589.5,1.35585
+2025_03,Indian Overseas Bank,Public Sector,292.32,1.16928
+2025_03,IndusInd Bank,Private,203.78,0.061134
+2025_03,Jammu & Kashmir Bank,Private,88.86,1.013004
+2025_03,Jio Payments Bank,Payments Bank,48.73,3.523179
+2025_03,Karnataka Bank,Private,144.19,0.879559
+2025_03,Karnataka Grameena Bank,Regional Rural,36.0,0.4176
+2025_03,Karur Vysya Bank,Private,90.86,0.245322
+2025_03,Kerala Gramin Bank,Regional Rural,43.54,0.574728
+2025_03,Kotak Mahindra Bank,Private,938.6,0.18772
+2025_03,Maharashtra Gramin Bank,Regional Rural,35.59,0.53385
+2025_03,NSDL Payments Bank,Payments Bank,34.89,4.040262
+2025_03,Punjab National Bank,Public Sector,1043.06,3.442098
+2025_03,Punjab and Sind Bank,Public Sector,55.66,0.350658
+2025_03,Rajasthan Gramin Bank,Regional Rural,34.54,0.590634
+2025_03,Saraswat Co-operative Bank,Co-operative,29.58,0.1479
+2025_03,South Indian Bank,Private,70.22,0.056176
+2025_03,State Bank of India,Public Sector,4956.07,44.60463
+2025_03,UCO Bank,Public Sector,254.76,0.229284
+2025_03,Union Bank of India,Public Sector,1173.28,0.703968
+2025_03,Yes Bank,Private,167.37,0.184107
+2025_04,AU Small Finance Bank,Small Finance,73.95,0.199665
+2025_04,Airtel Payments Bank,Payments Bank,567.67,2.611282
+2025_04,Axis Bank,Private,837.82,0.083782
+2025_04,Bandhan Bank,Private,82.44,0.527616
+2025_04,Bank of Baroda,Public Sector,1243.19,0.124319
+2025_04,Bank of India,Public Sector,578.05,5.31806
+2025_04,Bank of Maharashtra,Public Sector,205.33,0.102665
+2025_04,Canara Bank,Public Sector,876.59,1.227226
+2025_04,Central Bank of India,Public Sector,260.39,1.666496
+2025_04,City Union Bank,Private,52.19,0.140913
+2025_04,DBS Bank India,Foreign,31.44,0.003144
+2025_04,ESAF Small Finance Bank,Small Finance,30.46,0.01523
+2025_04,Federal Bank,Private,245.91,0.0
+2025_04,Fino Payments Bank,Payments Bank,209.14,0.20914
+2025_04,HDFC Bank,Private,1471.2,0.0
+2025_04,ICICI Bank,Private,697.48,0.209244
+2025_04,IDBI Bank,Private,195.97,0.293955
+2025_04,IDFC First Bank,Private,111.75,0.011175
+2025_04,India Post Payments Bank,Payments Bank,554.68,1.164828
+2025_04,Indian Bank,Public Sector,581.43,0.0
+2025_04,Indian Overseas Bank,Public Sector,288.12,0.633864
+2025_04,IndusInd Bank,Private,199.26,0.19926
+2025_04,Jammu & Kashmir Bank,Private,94.27,0.989835
+2025_04,Jio Payments Bank,Payments Bank,49.43,0.286694
+2025_04,Karnataka Bank,Private,137.3,1.74371
+2025_04,Karnataka Grameena Bank,Regional Rural,34.52,0.96656
+2025_04,Karur Vysya Bank,Private,87.89,0.17578
+2025_04,Kerala Gramin Bank,Regional Rural,41.93,0.50316
+2025_04,Kotak Mahindra Bank,Private,917.25,0.0
+2025_04,Maharashtra Gramin Bank,Regional Rural,35.66,0.973518
+2025_04,NSDL Payments Bank,Payments Bank,33.14,0.437448
+2025_04,Punjab National Bank,Public Sector,1033.6,3.72096
+2025_04,Punjab and Sind Bank,Public Sector,54.5,0.25615
+2025_04,Rajasthan Gramin Bank,Regional Rural,33.47,0.103757
+2025_04,Saraswat Co-operative Bank,Co-operative,28.81,0.0
+2025_04,South Indian Bank,Private,66.92,0.006692
+2025_04,State Bank of India,Public Sector,4850.52,36.3789
+2025_04,UCO Bank,Public Sector,252.89,0.834537
+2025_04,Union Bank of India,Public Sector,1139.95,5.357765
+2025_04,Yes Bank,Private,168.8,0.05064
+2025_05,AU Small Finance Bank,Small Finance,73.85,0.214165
+2025_05,Airtel Payments Bank,Payments Bank,573.79,2.409918
+2025_05,Axis Bank,Private,852.6,0.0
+2025_05,Bandhan Bank,Private,86.69,0.208056
+2025_05,Bank of Baroda,Public Sector,1262.84,1.136556
+2025_05,Bank of India,Public Sector,587.21,5.813379
+2025_05,Bank of Maharashtra,Public Sector,204.66,0.368388
+2025_05,Canara Bank,Public Sector,903.21,0.632247
+2025_05,Central Bank of India,Public Sector,265.24,1.379248
+2025_05,City Union Bank,Private,53.56,0.091052
+2025_05,DBS Bank India,Foreign,31.69,0.038028
+2025_05,ESAF Small Finance Bank,Small Finance,32.02,0.060838
+2025_05,Federal Bank,Private,251.18,0.276298
+2025_05,Fino Payments Bank,Payments Bank,213.85,0.491855
+2025_05,HDFC Bank,Private,1512.37,1.814844
+2025_05,ICICI Bank,Private,713.35,0.071335
+2025_05,IDBI Bank,Private,199.11,0.935817
+2025_05,IDFC First Bank,Private,113.06,0.05653
+2025_05,India Post Payments Bank,Payments Bank,576.1,1.20981
+2025_05,Indian Bank,Public Sector,593.72,1.840532
+2025_05,Indian Overseas Bank,Public Sector,298.9,0.8967
+2025_05,IndusInd Bank,Private,203.19,0.325104
+2025_05,Jammu & Kashmir Bank,Private,96.68,1.140824
+2025_05,Jio Payments Bank,Payments Bank,52.13,0.385762
+2025_05,Karnataka Bank,Private,140.77,0.295617
+2025_05,Karnataka Grameena Bank,Regional Rural,34.59,0.470424
+2025_05,Karur Vysya Bank,Private,90.61,0.126854
+2025_05,Kerala Gramin Bank,Regional Rural,44.18,0.450636
+2025_05,Kotak Mahindra Bank,Private,927.5,0.83475
+2025_05,Maharashtra Gramin Bank,Regional Rural,35.09,0.533368
+2025_05,NSDL Payments Bank,Payments Bank,35.02,0.15759
+2025_05,Punjab National Bank,Public Sector,1068.01,2.13602
+2025_05,Punjab and Sind Bank,Public Sector,56.71,0.300563
+2025_05,Rajasthan Gramin Bank,Regional Rural,32.88,0.203856
+2025_05,Saraswat Co-operative Bank,Co-operative,28.72,0.011488
+2025_05,South Indian Bank,Private,69.84,0.076824
+2025_05,State Bank of India,Public Sector,4972.91,12.432275
+2025_05,UCO Bank,Public Sector,259.36,0.38904
+2025_05,Union Bank of India,Public Sector,1168.19,1.051371
+2025_05,Yes Bank,Private,175.35,0.157815
+2025_06,AU Small Finance Bank,Small Finance,72.91,0.029164
+2025_06,Airtel Payments Bank,Payments Bank,569.33,2.27732
+2025_06,Axis Bank,Private,834.65,3.00474
+2025_06,Bandhan Bank,Private,84.89,0.415961
+2025_06,Bank of Baroda,Public Sector,1239.11,0.371733
+2025_06,Bank of India,Public Sector,570.58,7.41754
+2025_06,Bank of Maharashtra,Public Sector,200.61,0.060183
+2025_06,Canara Bank,Public Sector,889.37,2.845984
+2025_06,Central Bank of India,Public Sector,265.57,1.115394
+2025_06,City Union Bank,Private,52.89,0.10578
+2025_06,DBS Bank India,Foreign,30.55,0.058045
+2025_06,ESAF Small Finance Bank,Small Finance,31.54,0.03154
+2025_06,Federal Bank,Private,242.1,0.04842
+2025_06,Fino Payments Bank,Payments Bank,209.27,1.841576
+2025_06,HDFC Bank,Private,1472.04,1.177632
+2025_06,ICICI Bank,Private,696.88,0.209064
+2025_06,IDBI Bank,Private,193.91,0.523557
+2025_06,IDFC First Bank,Private,112.34,0.157276
+2025_06,India Post Payments Bank,Payments Bank,580.38,2.379558
+2025_06,Indian Bank,Public Sector,586.64,0.469312
+2025_06,Indian Overseas Bank,Public Sector,298.47,1.343115
+2025_06,IndusInd Bank,Private,196.57,1.258048
+2025_06,Jammu & Kashmir Bank,Private,97.27,0.710071
+2025_06,Jio Payments Bank,Payments Bank,52.13,0.526513
+2025_06,Karnataka Bank,Private,138.5,0.34625
+2025_06,Karnataka Grameena Bank,Regional Rural,34.24,0.876544
+2025_06,Karur Vysya Bank,Private,89.99,0.260971
+2025_06,Kerala Gramin Bank,Regional Rural,43.3,0.68414
+2025_06,Kotak Mahindra Bank,Private,906.5,0.3626
+2025_06,Maharashtra Gramin Bank,Regional Rural,34.01,0.289085
+2025_06,NSDL Payments Bank,Payments Bank,38.69,0.286306
+2025_06,Punjab National Bank,Public Sector,1053.0,0.2106
+2025_06,Punjab and Sind Bank,Public Sector,55.07,0.583742
+2025_06,Rajasthan Gramin Bank,Regional Rural,33.3,0.48951
+2025_06,Saraswat Co-operative Bank,Co-operative,28.21,0.022568
+2025_06,South Indian Bank,Private,68.49,0.130131
+2025_06,State Bank of India,Public Sector,4917.29,26.553366
+2025_06,UCO Bank,Public Sector,254.42,1.043122
+2025_06,Union Bank of India,Public Sector,1144.76,1.259236
+2025_06,Yes Bank,Private,180.35,0.14428
+2025_07,AU Small Finance Bank,Small Finance,77.71,0.528428
+2025_07,Airtel Payments Bank,Payments Bank,615.75,0.677325
+2025_07,Axis Bank,Private,875.5,0.3502
+2025_07,Bandhan Bank,Private,90.18,0.604206
+2025_07,Bank of Baroda,Public Sector,1328.01,2.921622
+2025_07,Bank of India,Public Sector,606.19,14.791036
+2025_07,Bank of Maharashtra,Public Sector,213.67,0.277771
+2025_07,Canara Bank,Public Sector,942.67,2.262408
+2025_07,Central Bank of India,Public Sector,292.2,2.36682
+2025_07,City Union Bank,Private,56.65,0.07931
+2025_07,DBS Bank India,Foreign,31.81,0.047715
+2025_07,ESAF Small Finance Bank,Small Finance,33.38,0.013352
+2025_07,Federal Bank,Private,257.37,0.283107
+2025_07,Fino Payments Bank,Payments Bank,223.0,1.4272
+2025_07,HDFC Bank,Private,1543.98,1.235184
+2025_07,ICICI Bank,Private,735.99,0.147198
+2025_07,IDBI Bank,Private,204.29,0.449438
+2025_07,IDFC First Bank,Private,118.94,0.214092
+2025_07,India Post Payments Bank,Payments Bank,637.61,0.765132
+2025_07,Indian Bank,Public Sector,631.57,1.578925
+2025_07,Indian Overseas Bank,Public Sector,322.83,2.453508
+2025_07,IndusInd Bank,Private,211.2,0.2112
+2025_07,Jammu & Kashmir Bank,Private,106.4,6.16056
+2025_07,Jio Payments Bank,Payments Bank,58.03,0.806617
+2025_07,Karnataka Bank,Private,140.62,0.576542
+2025_07,Karnataka Grameena Bank,Regional Rural,34.96,0.307648
+2025_07,Karur Vysya Bank,Private,95.01,0.769581
+2025_07,Kerala Gramin Bank,Regional Rural,46.93,0.769652
+2025_07,Kotak Mahindra Bank,Private,960.38,0.192076
+2025_07,Maharashtra Gramin Bank,Regional Rural,37.37,0.582972
+2025_07,NSDL Payments Bank,Payments Bank,45.7,0.40673
+2025_07,Punjab National Bank,Public Sector,1106.8,2.10292
+2025_07,Punjab and Sind Bank,Public Sector,57.19,0.497553
+2025_07,Rajasthan Gramin Bank,Regional Rural,36.15,0.86037
+2025_07,Saraswat Co-operative Bank,Co-operative,29.63,0.044445
+2025_07,South Indian Bank,Private,72.87,0.174888
+2025_07,State Bank of India,Public Sector,5214.74,31.809914
+2025_07,UCO Bank,Public Sector,273.67,0.492606
+2025_07,Union Bank of India,Public Sector,1200.25,2.4005
+2025_07,Yes Bank,Private,203.24,0.223564
+2025_08,AU Small Finance Bank,Small Finance,79.26,1.846758
+2025_08,Airtel Payments Bank,Payments Bank,637.23,0.764676
+2025_08,Axis Bank,Private,902.87,0.180574
+2025_08,Bandhan Bank,Private,92.44,0.13866
+2025_08,Bank of Baroda,Public Sector,1369.53,0.684765
+2025_08,Bank of India,Public Sector,605.1,26.14032
+2025_08,Bank of Maharashtra,Public Sector,218.97,0.131382
+2025_08,Canara Bank,Public Sector,970.63,3.494268
+2025_08,Central Bank of India,Public Sector,307.77,3.323916
+2025_08,City Union Bank,Private,57.26,0.062986
+2025_08,DBS Bank India,Foreign,31.37,0.464276
+2025_08,ESAF Small Finance Bank,Small Finance,34.96,0.027968
+2025_08,Federal Bank,Private,266.43,1.571937
+2025_08,Fino Payments Bank,Payments Bank,237.47,3.372074
+2025_08,HDFC Bank,Private,1581.09,0.158109
+2025_08,ICICI Bank,Private,752.78,3.914456
+2025_08,IDBI Bank,Private,206.69,1.715527
+2025_08,IDFC First Bank,Private,120.47,0.096376
+2025_08,India Post Payments Bank,Payments Bank,674.59,6.273687
+2025_08,Indian Bank,Public Sector,653.87,0.915418
+2025_08,Indian Overseas Bank,Public Sector,330.15,2.11296
+2025_08,IndusInd Bank,Private,216.95,0.56407
+2025_08,Jammu & Kashmir Bank,Private,99.01,1.158417
+2025_08,Jio Payments Bank,Payments Bank,61.01,2.165855
+2025_08,Karnataka Bank,Private,142.0,0.0994
+2025_08,Karnataka Grameena Bank,Regional Rural,34.89,0.439614
+2025_08,Karur Vysya Bank,Private,95.13,0.561267
+2025_08,Kerala Gramin Bank,Regional Rural,50.92,1.369748
+2025_08,Kotak Mahindra Bank,Private,978.17,1.271621
+2025_08,Maharashtra Gramin Bank,Regional Rural,38.08,0.929152
+2025_08,NSDL Payments Bank,Payments Bank,51.33,0.66729
+2025_08,Punjab National Bank,Public Sector,1131.31,2.149489
+2025_08,Punjab and Sind Bank,Public Sector,59.04,0.507744
+2025_08,Rajasthan Gramin Bank,Regional Rural,32.73,0.880437
+2025_08,Saraswat Co-operative Bank,Co-operative,30.02,0.411274
+2025_08,South Indian Bank,Private,76.06,0.182544
+2025_08,State Bank of India,Public Sector,5368.74,22.548708
+2025_08,UCO Bank,Public Sector,283.93,1.050541
+2025_08,Union Bank of India,Public Sector,1233.2,9.249
+2025_08,Yes Bank,Private,177.66,0.26649
+2025_09,AU Small Finance Bank,Small Finance,77.16,0.509256
+2025_09,Airtel Payments Bank,Payments Bank,626.6,1.44118
+2025_09,Axis Bank,Private,902.48,0.090248
+2025_09,Bandhan Bank,Private,91.72,0.293504
+2025_09,Bank of Baroda,Public Sector,1356.34,1.763242
+2025_09,Bank of India,Public Sector,603.94,1.147486
+2025_09,Bank of Maharashtra,Public Sector,213.37,0.64011
+2025_09,Canara Bank,Public Sector,962.6,2.69528
+2025_09,Central Bank of India,Public Sector,311.91,2.058606
+2025_09,City Union Bank,Private,56.06,0.08409
+2025_09,DBS Bank India,Foreign,30.33,0.021231
+2025_09,ESAF Small Finance Bank,Small Finance,34.03,0.047642
+2025_09,Federal Bank,Private,259.32,0.12966
+2025_09,Fino Payments Bank,Payments Bank,231.13,3.050916
+2025_09,HDFC Bank,Private,1536.13,0.153613
+2025_09,ICICI Bank,Private,730.11,0.073011
+2025_09,IDBI Bank,Private,201.57,1.028007
+2025_09,IDFC First Bank,Private,114.4,0.03432
+2025_09,India Post Payments Bank,Payments Bank,657.46,9.467424
+2025_09,Indian Bank,Public Sector,647.09,1.29418
+2025_09,Indian Overseas Bank,Public Sector,329.04,0.855504
+2025_09,IndusInd Bank,Private,213.9,0.6417
+2025_09,Jammu & Kashmir Bank,Private,94.62,0.444714
+2025_09,Jio Payments Bank,Payments Bank,63.71,0.44597
+2025_09,Karnataka Bank,Private,141.24,0.225984
+2025_09,Karnataka Grameena Bank,Regional Rural,31.17,1.823445
+2025_09,Karur Vysya Bank,Private,92.71,0.37084
+2025_09,Kerala Gramin Bank,Regional Rural,49.94,2.936472
+2025_09,Kotak Mahindra Bank,Private,965.85,0.96585
+2025_09,Maharashtra Gramin Bank,Regional Rural,30.47,0.950664
+2025_09,NSDL Payments Bank,Payments Bank,50.72,0.71008
+2025_09,Punjab National Bank,Public Sector,1118.17,1.565438
+2025_09,Punjab and Sind Bank,Public Sector,59.04,0.891504
+2025_09,Rajasthan Gramin Bank,Regional Rural,42.78,0.752928
+2025_09,Saraswat Co-operative Bank,Co-operative,29.27,0.149277
+2025_09,South Indian Bank,Private,73.96,0.22188
+2025_09,State Bank of India,Public Sector,5275.12,33.760768
+2025_09,UCO Bank,Public Sector,281.68,2.225272
+2025_09,Union Bank of India,Public Sector,1215.12,0.60756
+2025_09,Yes Bank,Private,163.15,0.22841
+2025_10,AU Small Finance Bank,Small Finance,82.21,1.488001
+2025_10,Airtel Payments Bank,Payments Bank,671.92,0.403152
+2025_10,Axis Bank,Private,954.46,0.0
+2025_10,Bandhan Bank,Private,94.16,0.320144
+2025_10,Bank of Baroda,Public Sector,1438.02,0.575208
+2025_10,Bank of India,Public Sector,642.99,1.993269
+2025_10,Bank of Maharashtra,Public Sector,230.93,0.300209
+2025_10,Canara Bank,Public Sector,1014.04,0.608424
+2025_10,Central Bank of India,Public Sector,333.63,1.701513
+2025_10,City Union Bank,Private,57.97,0.092752
+2025_10,DBS Bank India,Foreign,31.38,0.003138
+2025_10,ESAF Small Finance Bank,Small Finance,35.02,0.080546
+2025_10,Federal Bank,Private,273.16,0.109264
+2025_10,Fino Payments Bank,Payments Bank,248.52,4.622472
+2025_10,HDFC Bank,Private,1638.91,0.327782
+2025_10,ICICI Bank,Private,769.72,0.076972
+2025_10,IDBI Bank,Private,210.68,0.779516
+2025_10,IDFC First Bank,Private,121.18,0.145416
+2025_10,India Post Payments Bank,Payments Bank,712.41,5.271834
+2025_10,Indian Bank,Public Sector,687.32,0.756052
+2025_10,Indian Overseas Bank,Public Sector,350.56,0.245392
+2025_10,IndusInd Bank,Private,225.19,0.698089
+2025_10,Jammu & Kashmir Bank,Private,103.76,1.369632
+2025_10,Jio Payments Bank,Payments Bank,71.17,0.263329
+2025_10,Karnataka Bank,Private,147.34,0.29468
+2025_10,Karnataka Grameena Bank,Regional Rural,44.83,1.712506
+2025_10,Karur Vysya Bank,Private,95.19,0.361722
+2025_10,Kerala Gramin Bank,Regional Rural,51.97,1.080976
+2025_10,Kotak Mahindra Bank,Private,1031.11,0.309333
+2025_10,Maharashtra Gramin Bank,Regional Rural,37.14,0.553386
+2025_10,NSDL Payments Bank,Payments Bank,58.08,0.191664
+2025_10,Punjab National Bank,Public Sector,1156.34,2.428314
+2025_10,Punjab and Sind Bank,Public Sector,61.44,3.059712
+2025_10,Rajasthan Gramin Bank,Regional Rural,47.67,0.386127
+2025_10,Saraswat Co-operative Bank,Co-operative,32.19,0.189921
+2025_10,South Indian Bank,Private,76.87,0.046122
+2025_10,State Bank of India,Public Sector,5531.27,30.421985
+2025_10,UCO Bank,Public Sector,296.04,0.976932
+2025_10,Union Bank of India,Public Sector,1282.39,0.512956
+2025_10,Yes Bank,Private,189.91,0.170919
+2025_11,AU Small Finance Bank,Small Finance,79.93,0.759335
+2025_11,Airtel Payments Bank,Payments Bank,655.9,1.50857
+2025_11,Axis Bank,Private,989.22,0.0
+2025_11,Bandhan Bank,Private,92.91,1.040592
+2025_11,Bank of Baroda,Public Sector,1420.1,1.56211
+2025_11,Bank of India,Public Sector,637.79,4.209414
+2025_11,Bank of Maharashtra,Public Sector,228.31,0.182648
+2025_11,Canara Bank,Public Sector,1012.47,6.783549
+2025_11,Central Bank of India,Public Sector,334.49,3.110757
+2025_11,City Union Bank,Private,57.73,0.046184
+2025_11,DBS Bank India,Foreign,30.93,0.040209
+2025_11,ESAF Small Finance Bank,Small Finance,34.85,0.22304
+2025_11,Federal Bank,Private,270.16,0.081048
+2025_11,Fino Payments Bank,Payments Bank,242.83,3.253922
+2025_11,HDFC Bank,Private,1587.84,0.317568
+2025_11,ICICI Bank,Private,743.57,0.669213
+2025_11,IDBI Bank,Private,205.9,0.28826
+2025_11,IDFC First Bank,Private,121.41,0.060705
+2025_11,India Post Payments Bank,Payments Bank,722.11,5.05477
+2025_11,Indian Bank,Public Sector,688.17,1.926876
+2025_11,Indian Overseas Bank,Public Sector,353.99,7.256795
+2025_11,IndusInd Bank,Private,218.34,1.615716
+2025_11,Jammu & Kashmir Bank,Private,102.21,1.257183
+2025_11,Jio Payments Bank,Payments Bank,75.81,1.493457
+2025_11,Karnataka Bank,Private,147.88,0.192244
+2025_11,Karnataka Grameena Bank,Regional Rural,48.12,1.101948
+2025_11,Karur Vysya Bank,Private,95.46,0.114552
+2025_11,Kerala Gramin Bank,Regional Rural,52.13,0.406614
+2025_11,Kotak Mahindra Bank,Private,1010.55,3.84009
+2025_11,Maharashtra Gramin Bank,Regional Rural,37.47,0.284772
+2025_11,NSDL Payments Bank,Payments Bank,58.75,0.405375
+2025_11,Punjab National Bank,Public Sector,1130.68,3.165904
+2025_11,Punjab and Sind Bank,Public Sector,59.84,0.496672
+2025_11,Rajasthan Gramin Bank,Regional Rural,49.22,1.392926
+2025_11,Saraswat Co-operative Bank,Co-operative,31.18,0.137192
+2025_11,South Indian Bank,Private,77.11,0.185064
+2025_11,State Bank of India,Public Sector,5514.06,15.990774
+2025_11,UCO Bank,Public Sector,293.38,0.264042
+2025_11,Union Bank of India,Public Sector,1274.78,1.784692
+2025_11,Yes Bank,Private,175.69,0.298673
+2025_12,AU Small Finance Bank,Small Finance,85.25,0.1364
+2025_12,Airtel Payments Bank,Payments Bank,713.93,1.713432
+2025_12,Axis Bank,Private,1107.12,0.110712
+2025_12,Bandhan Bank,Private,97.47,0.0
+2025_12,Bank of Baroda,Public Sector,1514.5,1.66595
+2025_12,Bank of India,Public Sector,675.44,1.485968
+2025_12,Bank of Maharashtra,Public Sector,241.41,0.651807
+2025_12,Canara Bank,Public Sector,1076.87,8.61496
+2025_12,Central Bank of India,Public Sector,361.51,2.928231
+2025_12,City Union Bank,Private,61.25,0.042875
+2025_12,DBS Bank India,Foreign,32.42,0.01621
+2025_12,ESAF Small Finance Bank,Small Finance,36.95,0.11085
+2025_12,Federal Bank,Private,287.32,0.316052
+2025_12,Fino Payments Bank,Payments Bank,257.61,1.313811
+2025_12,HDFC Bank,Private,1654.3,0.49629
+2025_12,ICICI Bank,Private,777.48,0.38874
+2025_12,IDBI Bank,Private,216.21,0.86484
+2025_12,IDFC First Bank,Private,126.76,0.038028
+2025_12,India Post Payments Bank,Payments Bank,770.88,4.856544
+2025_12,Indian Bank,Public Sector,728.78,1.603316
+2025_12,Indian Overseas Bank,Public Sector,373.86,3.775986
+2025_12,IndusInd Bank,Private,232.46,0.58115
+2025_12,Jammu & Kashmir Bank,Private,107.49,0.53745
+2025_12,Jio Payments Bank,Payments Bank,85.37,2.347675
+2025_12,Karnataka Bank,Private,158.04,0.23706
+2025_12,Karnataka Grameena Bank,Regional Rural,53.94,0.145638
+2025_12,Karur Vysya Bank,Private,102.37,0.122844
+2025_12,Kerala Gramin Bank,Regional Rural,55.2,0.17112
+2025_12,Kotak Mahindra Bank,Private,1075.99,0.107599
+2025_12,Maharashtra Gramin Bank,Regional Rural,39.27,0.596904
+2025_12,NSDL Payments Bank,Payments Bank,67.06,1.468614
+2025_12,Punjab National Bank,Public Sector,1206.23,6.754888
+2025_12,Punjab and Sind Bank,Public Sector,62.97,0.887877
+2025_12,Rajasthan Gramin Bank,Regional Rural,54.91,1.806539
+2025_12,Saraswat Co-operative Bank,Co-operative,33.09,0.185304
+2025_12,South Indian Bank,Private,81.38,0.032552
+2025_12,State Bank of India,Public Sector,5833.74,33.252318
+2025_12,UCO Bank,Public Sector,311.19,0.466785
+2025_12,Union Bank of India,Public Sector,1346.98,7.812484
+2025_12,Yes Bank,Private,182.31,0.218772
+2026_01,AU Small Finance Bank,Small Finance,87.17,0.488152
+2026_01,Airtel Payments Bank,Payments Bank,738.09,1.328562
+2026_01,Axis Bank,Private,1016.49,0.0
+2026_01,Bandhan Bank,Private,99.04,0.287216
+2026_01,Bank of Baroda,Public Sector,1542.14,0.154214
+2026_01,Bank of India,Public Sector,687.39,0.343695
+2026_01,Bank of Maharashtra,Public Sector,246.23,0.024623
+2026_01,Canara Bank,Public Sector,1093.77,6.015735
+2026_01,Central Bank of India,Public Sector,373.55,1.04594
+2026_01,City Union Bank,Private,60.03,0.030015
+2026_01,DBS Bank India,Foreign,31.99,0.025592
+2026_01,ESAF Small Finance Bank,Small Finance,37.02,0.233226
+2026_01,Federal Bank,Private,290.33,0.087099
+2026_01,Fino Payments Bank,Payments Bank,229.08,1.763916
+2026_01,HDFC Bank,Private,1651.17,0.825585
+2026_01,ICICI Bank,Private,764.26,3.05704
+2026_01,IDBI Bank,Private,218.9,0.32835
+2026_01,IDFC First Bank,Private,131.03,0.026206
+2026_01,India Post Payments Bank,Payments Bank,832.71,5.329344
+2026_01,Indian Bank,Public Sector,738.42,1.402998
+2026_01,Indian Overseas Bank,Public Sector,383.18,0.804678
+2026_01,IndusInd Bank,Private,237.56,0.380096
+2026_01,Jammu & Kashmir Bank,Private,105.46,0.326926
+2026_01,Jio Payments Bank,Payments Bank,90.12,0.639852
+2026_01,Karnataka Bank,Private,155.9,0.37416
+2026_01,Karnataka Grameena Bank,Regional Rural,55.87,0.569874
+2026_01,Karur Vysya Bank,Private,101.3,0.13169
+2026_01,Kerala Gramin Bank,Regional Rural,57.0,0.171
+2026_01,Kotak Mahindra Bank,Private,1091.42,0.0
+2026_01,Maharashtra Gramin Bank,Regional Rural,41.15,0.695435
+2026_01,NSDL Payments Bank,Payments Bank,72.22,1.29996
+2026_01,Punjab National Bank,Public Sector,1222.89,6.603606
+2026_01,Punjab and Sind Bank,Public Sector,63.67,0.452057
+2026_01,Rajasthan Gramin Bank,Regional Rural,57.4,1.14226
+2026_01,Saraswat Co-operative Bank,Co-operative,33.06,0.089262
+2026_01,South Indian Bank,Private,81.99,0.049194
+2026_01,State Bank of India,Public Sector,5855.79,18.738528
+2026_01,UCO Bank,Public Sector,316.57,0.063314
+2026_01,Union Bank of India,Public Sector,1353.05,3.24732
+2026_01,Yes Bank,Private,172.58,0.103548
+2026_02,AU Small Finance Bank,Small Finance,81.88,0.0
+2026_02,Airtel Payments Bank,Payments Bank,680.62,1.70155
+2026_02,Axis Bank,Private,934.11,0.0
+2026_02,Bandhan Bank,Private,92.43,0.231075
+2026_02,Bank of Baroda,Public Sector,1460.03,0.146003
+2026_02,Bank of India,Public Sector,644.12,3.671484
+2026_02,Bank of Maharashtra,Public Sector,229.72,0.022972
+2026_02,Canara Bank,Public Sector,1029.34,1.54401
+2026_02,Central Bank of India,Public Sector,357.01,2.85608
+2026_02,City Union Bank,Private,57.07,0.11414
+2026_02,DBS Bank India,Foreign,29.9,0.06578
+2026_02,ESAF Small Finance Bank,Small Finance,34.11,0.088686
+2026_02,Federal Bank,Private,266.98,0.186886
+2026_02,Fino Payments Bank,Payments Bank,236.38,0.141828
+2026_02,HDFC Bank,Private,1525.33,1.372797
+2026_02,ICICI Bank,Private,691.15,0.0
+2026_02,IDBI Bank,Private,203.74,0.0
+2026_02,IDFC First Bank,Private,143.48,0.602616
+2026_02,India Post Payments Bank,Payments Bank,769.03,4.537277
+2026_02,Indian Bank,Public Sector,703.41,0.070341
+2026_02,Indian Overseas Bank,Public Sector,369.12,0.332208
+2026_02,IndusInd Bank,Private,222.25,0.66675
+2026_02,Jammu & Kashmir Bank,Private,99.71,0.139594
+2026_02,Jio Payments Bank,Payments Bank,89.08,0.249424
+2026_02,Karnataka Bank,Private,145.72,0.495448
+2026_02,Karnataka Grameena Bank,Regional Rural,53.13,0.770385
+2026_02,Karur Vysya Bank,Private,96.54,0.135156
+2026_02,Kerala Gramin Bank,Regional Rural,52.11,0.15633
+2026_02,Kotak Mahindra Bank,Private,1020.92,0.0
+2026_02,Maharashtra Gramin Bank,Regional Rural,38.34,0.548262
+2026_02,NSDL Payments Bank,Payments Bank,68.12,3.324256
+2026_02,Punjab National Bank,Public Sector,1150.14,7.015854
+2026_02,Punjab and Sind Bank,Public Sector,61.26,0.159276
+2026_02,Rajasthan Gramin Bank,Regional Rural,56.22,1.045692
+2026_02,Saraswat Co-operative Bank,Co-operative,30.91,0.114367
+2026_02,South Indian Bank,Private,75.83,0.045498
+2026_02,State Bank of India,Public Sector,5518.02,2.207208
+2026_02,UCO Bank,Public Sector,298.32,0.626472
+2026_02,Union Bank of India,Public Sector,1285.21,0.128521
+2026_02,Yes Bank,Private,154.27,0.092562
+2026_03,AU Small Finance Bank,Small Finance,92.46,0.09246
+2026_03,Airtel Payments Bank,Payments Bank,787.26,1.810698
+2026_03,Axis Bank,Private,1029.58,0.0
+2026_03,Bandhan Bank,Private,102.11,0.755614
+2026_03,Bank of Baroda,Public Sector,1649.23,1.64923
+2026_03,Bank of India,Public Sector,725.98,3.339508
+2026_03,Bank of Maharashtra,Public Sector,260.31,0.728868
+2026_03,Canara Bank,Public Sector,1160.95,2.205805
+2026_03,Central Bank of India,Public Sector,409.5,3.64455
+2026_03,City Union Bank,Private,62.47,0.237386
+2026_03,DBS Bank India,Foreign,33.05,0.03305
+2026_03,ESAF Small Finance Bank,Small Finance,38.08,0.262752
+2026_03,Federal Bank,Private,293.37,0.264033
+2026_03,Fino Payments Bank,Payments Bank,275.22,0.165132
+2026_03,HDFC Bank,Private,1703.53,0.0
+2026_03,ICICI Bank,Private,768.31,1.229296
+2026_03,IDBI Bank,Private,228.49,1.233846
+2026_03,IDFC First Bank,Private,163.66,0.049098
+2026_03,India Post Payments Bank,Payments Bank,884.14,1.679866
+2026_03,Indian Bank,Public Sector,794.12,0.952944
+2026_03,Indian Overseas Bank,Public Sector,417.72,0.083544
+2026_03,IndusInd Bank,Private,249.91,0.424847
+2026_03,Jammu & Kashmir Bank,Private,108.13,0.270325
+2026_03,Jio Payments Bank,Payments Bank,101.97,0.30591
+2026_03,Karnataka Bank,Private,163.57,0.343497
+2026_03,Karnataka Grameena Bank,Regional Rural,61.01,0.695514
+2026_03,Karur Vysya Bank,Private,108.15,0.313635
+2026_03,Kerala Gramin Bank,Regional Rural,58.84,0.135332
+2026_03,Kotak Mahindra Bank,Private,1134.21,1.587894
+2026_03,Maharashtra Gramin Bank,Regional Rural,44.51,1.540046
+2026_03,NSDL Payments Bank,Payments Bank,78.59,1.281017
+2026_03,Punjab National Bank,Public Sector,1301.5,1.69195
+2026_03,Punjab and Sind Bank,Public Sector,69.58,0.194824
+2026_03,Rajasthan Gramin Bank,Regional Rural,64.16,0.436288
+2026_03,Saraswat Co-operative Bank,Co-operative,34.68,0.180336
+2026_03,South Indian Bank,Private,84.24,0.176904
+2026_03,State Bank of India,Public Sector,6262.1,10.01936
+2026_03,UCO Bank,Public Sector,335.66,0.268528
+2026_03,Union Bank of India,Public Sector,1451.37,2.90274
+2026_03,Yes Bank,Private,167.38,0.284546
+2026_04,AU Small Finance Bank,Small Finance,89.99,0.557938
+2026_04,Airtel Payments Bank,Payments Bank,772.45,2.62633
+2026_04,Axis Bank,Private,1017.31,0.101731
+2026_04,Bandhan Bank,Private,100.26,0.421092
+2026_04,Bank of Baroda,Public Sector,1638.53,0.983118
+2026_04,Bank of India,Public Sector,712.52,0.285008
+2026_04,Bank of Maharashtra,Public Sector,259.61,0.389415
+2026_04,Canara Bank,Public Sector,1152.59,2.996734
+2026_04,Central Bank of India,Public Sector,408.62,5.679818
+2026_04,City Union Bank,Private,60.88,0.164376
+2026_04,DBS Bank India,Foreign,31.89,0.06378
+2026_04,ESAF Small Finance Bank,Small Finance,36.72,0.620568
+2026_04,Federal Bank,Private,288.29,0.144145
+2026_04,Fino Payments Bank,Payments Bank,268.5,0.5907
+2026_04,HDFC Bank,Private,1669.79,0.834895
+2026_04,ICICI Bank,Private,775.63,0.0
+2026_04,IDBI Bank,Private,226.76,0.249436
+2026_04,IDFC First Bank,Private,143.99,0.057596
+2026_04,India Post Payments Bank,Payments Bank,869.56,6.608656
+2026_04,Indian Bank,Public Sector,783.67,0.626936
+2026_04,Indian Overseas Bank,Public Sector,412.91,0.41291
+2026_04,IndusInd Bank,Private,248.08,0.272888
+2026_04,Jammu & Kashmir Bank,Private,116.59,0.046636
+2026_04,Jio Payments Bank,Payments Bank,102.39,0.460755
+2026_04,Karnataka Bank,Private,161.94,0.113358
+2026_04,Karnataka Grameena Bank,Regional Rural,61.4,1.58412
+2026_04,Karur Vysya Bank,Private,104.46,0.20892
+2026_04,Kerala Gramin Bank,Regional Rural,57.67,0.236447
+2026_04,Kotak Mahindra Bank,Private,1123.84,0.112384
+2026_04,Maharashtra Gramin Bank,Regional Rural,44.54,0.521118
+2026_04,NSDL Payments Bank,Payments Bank,80.35,2.948845
+2026_04,Punjab National Bank,Public Sector,1315.38,4.209216
+2026_04,Punjab and Sind Bank,Public Sector,69.04,0.200216
+2026_04,Rajasthan Gramin Bank,Regional Rural,65.75,3.964725
+2026_04,Saraswat Co-operative Bank,Co-operative,34.24,0.215712
+2026_04,South Indian Bank,Private,81.23,0.113722
+2026_04,State Bank of India,Public Sector,6183.11,10.511287
+2026_04,UCO Bank,Public Sector,329.07,0.493605
+2026_04,Union Bank of India,Public Sector,1447.9,0.0
+2026_04,Yes Bank,Private,169.52,0.288184
+2026_05,AU Small Finance Bank,Small Finance,95.59,0.19118
+2026_05,Airtel Payments Bank,Payments Bank,771.76,2.160928
+2026_05,Axis Bank,Private,1056.95,0.105695
+2026_05,Bandhan Bank,Private,101.98,0.948414
+2026_05,Bank of Baroda,Public Sector,1713.53,1.199471
+2026_05,Bank of India,Public Sector,749.48,0.37474
+2026_05,Bank of Maharashtra,Public Sector,263.89,0.818059
+2026_05,Canara Bank,Public Sector,1205.08,1.084572
+2026_05,Central Bank of India,Public Sector,429.9,6.62046
+2026_05,City Union Bank,Private,63.65,0.031825
+2026_05,DBS Bank India,Foreign,32.61,0.026088
+2026_05,ESAF Small Finance Bank,Small Finance,38.36,0.5754
+2026_05,Federal Bank,Private,300.98,0.120392
+2026_05,Fino Payments Bank,Payments Bank,286.37,1.43185
+2026_05,HDFC Bank,Private,1735.66,0.347132
+2026_05,ICICI Bank,Private,795.41,0.159082
+2026_05,IDBI Bank,Private,234.77,1.807729
+2026_05,IDFC First Bank,Private,167.07,0.050121
+2026_05,India Post Payments Bank,Payments Bank,895.96,3.763032
+2026_05,Indian Bank,Public Sector,804.65,4.18418
+2026_05,Indian Overseas Bank,Public Sector,437.45,0.08749
+2026_05,IndusInd Bank,Private,258.24,0.206592
+2026_05,Jammu & Kashmir Bank,Private,126.89,0.063445
+2026_05,Jio Payments Bank,Payments Bank,106.77,0.149478
+2026_05,Karnataka Bank,Private,167.31,0.351351
+2026_05,Karnataka Grameena Bank,Regional Rural,63.58,1.074502
+2026_05,Karur Vysya Bank,Private,109.01,0.196218
+2026_05,Kerala Gramin Bank,Regional Rural,61.29,0.18387
+2026_05,Kotak Mahindra Bank,Private,1164.23,0.116423
+2026_05,Maharashtra Gramin Bank,Regional Rural,46.28,0.499824
+2026_05,NSDL Payments Bank,Payments Bank,84.08,0.327912
+2026_05,Punjab National Bank,Public Sector,1397.83,12.161121
+2026_05,Punjab and Sind Bank,Public Sector,73.48,0.271876
+2026_05,Rajasthan Gramin Bank,Regional Rural,67.91,0.482161
+2026_05,Saraswat Co-operative Bank,Co-operative,35.29,0.3529
+2026_05,South Indian Bank,Private,85.44,0.333216
+2026_05,State Bank of India,Public Sector,6439.49,10.947133
+2026_05,UCO Bank,Public Sector,343.09,0.205854
+2026_05,Union Bank of India,Public Sector,1508.82,0.150882
+2026_05,Yes Bank,Private,175.62,0.228306
+2026_06,AU Small Finance Bank,Small Finance,94.61,0.217603
+2026_06,Airtel Payments Bank,Payments Bank,743.43,1.263831
+2026_06,Axis Bank,Private,1027.17,0.102717
+2026_06,Bandhan Bank,Private,100.63,0.171071
+2026_06,Bank of Baroda,Public Sector,1693.24,9.990116
+2026_06,Bank of India,Public Sector,736.01,2.281631
+2026_06,Bank of Maharashtra,Public Sector,258.36,0.852588
+2026_06,Canara Bank,Public Sector,1184.48,1.77672
+2026_06,Central Bank of India,Public Sector,427.37,2.906116
+2026_06,City Union Bank,Private,63.42,0.12684
+2026_06,DBS Bank India,Foreign,31.84,0.01592
+2026_06,ESAF Small Finance Bank,Small Finance,37.65,0.764295
+2026_06,Federal Bank,Private,291.75,0.087525
+2026_06,Fino Payments Bank,Payments Bank,279.67,1.510218
+2026_06,HDFC Bank,Private,1674.91,0.167491
+2026_06,ICICI Bank,Private,766.11,0.306444
+2026_06,IDBI Bank,Private,229.43,0.344145
+2026_06,IDFC First Bank,Private,164.31,0.082155
+2026_06,India Post Payments Bank,Payments Bank,880.55,0.52833
+2026_06,Indian Bank,Public Sector,783.26,1.801498
+2026_06,Indian Overseas Bank,Public Sector,439.77,4.529631
+2026_06,IndusInd Bank,Private,254.5,0.17815
+2026_06,Jammu & Kashmir Bank,Private,121.65,0.12165
+2026_06,Jio Payments Bank,Payments Bank,102.76,0.143864
+2026_06,Karnataka Bank,Private,162.68,0.08134
+2026_06,Karnataka Grameena Bank,Regional Rural,62.32,0.884944
+2026_06,Karur Vysya Bank,Private,108.75,0.174
+2026_06,Kerala Gramin Bank,Regional Rural,61.2,0.56304
+2026_06,Kotak Mahindra Bank,Private,1134.44,0.113444
+2026_06,Maharashtra Gramin Bank,Regional Rural,44.47,1.3341
+2026_06,NSDL Payments Bank,Payments Bank,81.77,0.711399
+2026_06,Punjab National Bank,Public Sector,1386.96,11.78916
+2026_06,Punjab and Sind Bank,Public Sector,72.31,2.248841
+2026_06,Rajasthan Gramin Bank,Regional Rural,69.82,1.061264
+2026_06,Saraswat Co-operative Bank,Co-operative,34.51,0.372708
+2026_06,South Indian Bank,Private,84.02,0.067216
+2026_06,State Bank of India,Public Sector,6316.41,15.159384
+2026_06,UCO Bank,Public Sector,341.95,0.307755
+2026_06,Union Bank of India,Public Sector,1482.26,1.778712
+2026_06,Yes Bank,Private,169.88,0.288796
+2026_07,AU Small Finance Bank,Small Finance,100.425014,0.2209350308
+2026_07,Airtel Payments Bank,Payments Bank,789.121996,3.7088733812
+2026_07,Axis Bank,Private,1056.594416,0.0
+2026_07,Bandhan Bank,Private,107.123257,0.428493028
+2026_07,Bank of Baroda,Public Sector,1774.42922,3.903744284
+2026_07,Bank of India,Public Sector,764.090044,5.1958122992
+2026_07,Bank of Maharashtra,Public Sector,263.628283,0.0527256566
+2026_07,Canara Bank,Public Sector,1251.608031,3.0038592744
+2026_07,Central Bank of India,Public Sector,453.774908,7.3965310004
+2026_07,City Union Bank,Private,67.169037,0.1141873629
+2026_07,DBS Bank India,Foreign,32.914432,0.0625374208
+2026_07,ESAF Small Finance Bank,Small Finance,38.877461,0.3421216568
+2026_07,Federal Bank,Private,305.65965,0.275093685
+2026_07,Fino Payments Bank,Payments Bank,294.376352,0.6770656096
+2026_07,HDFC Bank,Private,1737.216436,0.1737216436
+2026_07,ICICI Bank,Private,794.711223,1.3510090791
+2026_07,IDBI Bank,Private,235.99438,2.00595223
+2026_07,IDFC First Bank,Private,178.365633,0.0891828165
+2026_07,India Post Payments Bank,Payments Bank,923.913461,3.1413057674
+2026_07,Indian Bank,Public Sector,839.975814,0.5039854884
+2026_07,Indian Overseas Bank,Public Sector,466.803121,0.3734424968
+2026_07,IndusInd Bank,Private,267.270229,1.0423538931
+2026_07,Jammu & Kashmir Bank,Private,129.458828,0.2459717732
+2026_07,Jio Payments Bank,Payments Bank,104.70889,0.10470889
+2026_07,Karnataka Bank,Private,168.237518,0.3028275324
+2026_07,Karnataka Grameena Bank,Regional Rural,65.726068,0.2694768788
+2026_07,Karur Vysya Bank,Private,115.216589,0.1958682013
+2026_07,Kerala Gramin Bank,Regional Rural,65.992002,0.164980005
+2026_07,Kotak Mahindra Bank,Private,1173.985567,0.3521956701
+2026_07,Maharashtra Gramin Bank,Regional Rural,44.747514,0.67121271
+2026_07,NSDL Payments Bank,Payments Bank,86.463984,0.4582591152
+2026_07,Punjab National Bank,Public Sector,1470.120376,10.290842632
+2026_07,Punjab and Sind Bank,Public Sector,74.633656,0.3657049144
+2026_07,Rajasthan Gramin Bank,Regional Rural,74.239417,4.1796791771
+2026_07,Saraswat Co-operative Bank,Co-operative,34.528678,0.2209835392
+2026_07,South Indian Bank,Private,89.367662,0.089367662
+2026_07,State Bank of India,Public Sector,6622.022189,45.0297508852
+2026_07,UCO Bank,Public Sector,359.225624,0.3233030616
+2026_07,Union Bank of India,Public Sector,1544.225883,0.1544225883
+2026_07,Yes Bank,Private,178.473671,0.2498631394
+2026_08,AU Small Finance Bank,Small Finance,104.430043,0.0835440344
+2026_08,Airtel Payments Bank,Payments Bank,804.875344,0.9658504128
+2026_08,Axis Bank,Private,1071.072905,0.0
+2026_08,Bandhan Bank,Private,110.416792,0.6514590728
+2026_08,Bank of Baroda,Public Sector,1831.426252,0.7325705008
+2026_08,Bank of India,Public Sector,791.934482,0.9503213784
+2026_08,Bank of Maharashtra,Public Sector,274.233912,0.1645403472
+2026_08,Canara Bank,Public Sector,1282.886433,8.3387618145
+2026_08,Central Bank of India,Public Sector,478.279993,11.1917518362
+2026_08,City Union Bank,Private,67.953163,0.0475672141
+2026_08,DBS Bank India,Foreign,33.149834,0.0530397344
+2026_08,ESAF Small Finance Bank,Small Finance,41.09294,0.316415638
+2026_08,Federal Bank,Private,312.603681,1.7193202455
+2026_08,Fino Payments Bank,Payments Bank,303.469763,1.0621441705
+2026_08,HDFC Bank,Private,1786.328061,0.0
+2026_08,ICICI Bank,Private,829.389043,0.2488167129
+2026_08,IDBI Bank,Private,243.236917,0.4621501423
+2026_08,IDFC First Bank,Private,180.558173,0.0541674519
+2026_08,India Post Payments Bank,Payments Bank,950.234819,1.2353052647
+2026_08,Indian Bank,Public Sector,868.942048,2.9544029632
+2026_08,Indian Overseas Bank,Public Sector,483.833034,0.2902998204
+2026_08,IndusInd Bank,Private,275.943604,0.9382082536
+2026_08,Jammu & Kashmir Bank,Private,134.160522,0.1073284176
+2026_08,Jio Payments Bank,Payments Bank,101.649976,0.3456099184
+2026_08,Karnataka Bank,Private,171.821945,0.240550723
+2026_08,Karnataka Grameena Bank,Regional Rural,67.330569,0.1548603087
+2026_08,Karur Vysya Bank,Private,117.080579,0.234161158
+2026_08,Kerala Gramin Bank,Regional Rural,68.614167,0.5763590028
+2026_08,Kotak Mahindra Bank,Private,1213.960245,0.242792049
+2026_08,Maharashtra Gramin Bank,Regional Rural,45.874636,0.5642580228
+2026_08,NSDL Payments Bank,Payments Bank,85.056548,0.9951616116
+2026_08,Punjab National Bank,Public Sector,1539.539118,1.6934930298
+2026_08,Punjab and Sind Bank,Public Sector,76.938847,1.5003075165
+2026_08,Rajasthan Gramin Bank,Regional Rural,78.463399,0.9258681082
+2026_08,Saraswat Co-operative Bank,Co-operative,36.432795,0.1712341365
+2026_08,South Indian Bank,Private,91.450743,0.1646113374
+2026_08,State Bank of India,Public Sector,6845.842221,6.845842221
+2026_08,UCO Bank,Public Sector,373.505414,0.5229075796
+2026_08,Union Bank of India,Public Sector,1601.832921,3.203665842
+2026_08,Yes Bank,Private,178.173167,0.178173167
+2026_09,AU Small Finance Bank,Small Finance,102.828935,0.1542434025
+2026_09,Airtel Payments Bank,Payments Bank,759.542564,1.0633595896
+2026_09,Axis Bank,Private,1051.698361,0.1051698361
+2026_09,Bandhan Bank,Private,108.762956,0.1305155472
+2026_09,Bank of Baroda,Public Sector,1791.122983,0.7164491932
+2026_09,Bank of India,Public Sector,779.967266,1.8719214384
+2026_09,Bank of Maharashtra,Public Sector,271.541507,0.1086166028
+2026_09,Canara Bank,Public Sector,1265.752199,3.5441061572
+2026_09,Central Bank of India,Public Sector,472.28146,1.605756964
+2026_09,City Union Bank,Private,66.381132,0.0862954716
+2026_09,DBS Bank India,Foreign,32.05223,0.048078345
+2026_09,ESAF Small Finance Bank,Small Finance,38.777655,0.62044248
+2026_09,Federal Bank,Private,309.406733,0.4022287529
+2026_09,Fino Payments Bank,Payments Bank,291.374119,0.4953360023
+2026_09,HDFC Bank,Private,1737.562805,0.1737562805
+2026_09,ICICI Bank,Private,801.389214,5.8501412622
+2026_09,IDBI Bank,Private,235.714613,1.6264308297
+2026_09,IDFC First Bank,Private,183.924614,0.091962307
+2026_09,India Post Payments Bank,Payments Bank,928.108832,1.9490285472
+2026_09,Indian Bank,Public Sector,858.459516,0.6867676128
+2026_09,Indian Overseas Bank,Public Sector,483.165383,1.1595969192
+2026_09,IndusInd Bank,Private,274.072084,0.8770306688
+2026_09,Jammu & Kashmir Bank,Private,130.950514,0.1833307196
+2026_09,Jio Payments Bank,Payments Bank,97.534199,0.195068398
+2026_09,Karnataka Bank,Private,168.357327,0.0505071981
+2026_09,Karnataka Grameena Bank,Regional Rural,66.496332,0.2260875288
+2026_09,Karur Vysya Bank,Private,114.587,0.4698067
+2026_09,Kerala Gramin Bank,Regional Rural,69.062005,0.248623218
+2026_09,Kotak Mahindra Bank,Private,1198.335961,4.3140094596
+2026_09,Maharashtra Gramin Bank,Regional Rural,45.423786,0.5405430534
+2026_09,NSDL Payments Bank,Payments Bank,78.758256,0.866340816
+2026_09,Punjab National Bank,Public Sector,1531.682043,0.9190092258
+2026_09,Punjab and Sind Bank,Public Sector,76.787726,1.4282517036
+2026_09,Rajasthan Gramin Bank,Regional Rural,77.626901,0.6598286585
+2026_09,Saraswat Co-operative Bank,Co-operative,35.786855,0.128832678
+2026_09,South Indian Bank,Private,90.787833,0.0453939165
+2026_09,State Bank of India,Public Sector,6734.080234,25.5895048892
+2026_09,UCO Bank,Public Sector,368.98,0.147592
+2026_09,Union Bank of India,Public Sector,1563.796043,5.0041473376
+2026_09,Yes Bank,Private,175.495446,0.2105945352
+2026_10,AU Small Finance Bank,Small Finance,110.441152,0.0883529216
+2026_10,Airtel Payments Bank,Payments Bank,736.655641,0.6629900769
+2026_10,Axis Bank,Private,1131.923114,0.3395769342
+2026_10,Bandhan Bank,Private,115.812212,0.0810685484
+2026_10,Bank of Baroda,Public Sector,1902.874493,6.0891983776
+2026_10,Bank of India,Public Sector,837.779753,2.8484511602
+2026_10,Bank of Maharashtra,Public Sector,296.088954,0.1184355816
+2026_10,Canara Bank,Public Sector,1343.571997,2.1497151952
+2026_10,Central Bank of India,Public Sector,513.019335,1.641661872
+2026_10,City Union Bank,Private,69.170452,0.1521749944
+2026_10,DBS Bank India,Foreign,33.337079,0.0733415738
+2026_10,ESAF Small Finance Bank,Small Finance,36.421744,0.3860704864
+2026_10,Federal Bank,Private,320.441963,0.1281767852
+2026_10,Fino Payments Bank,Payments Bank,306.051212,0.5508921816
+2026_10,HDFC Bank,Private,1858.703536,0.5576110608
+2026_10,ICICI Bank,Private,858.310269,0.0858310269
+2026_10,IDBI Bank,Private,253.03174,1.214552352
+2026_10,IDFC First Bank,Private,205.328271,0.1642626168
+2026_10,India Post Payments Bank,Payments Bank,983.08054,11.30542621
+2026_10,Indian Bank,Public Sector,914.757954,2.1954190896
+2026_10,Indian Overseas Bank,Public Sector,515.522201,0.3608655407
+2026_10,IndusInd Bank,Private,295.091876,1.8590788188
+2026_10,Jammu & Kashmir Bank,Private,135.339767,0.3112814641
+2026_10,Jio Payments Bank,Payments Bank,102.089803,0.2654334878
+2026_10,Karnataka Bank,Private,176.364451,0.0881822255
+2026_10,Karnataka Grameena Bank,Regional Rural,71.136193,0.1351587667
+2026_10,Karur Vysya Bank,Private,119.655397,0.2153797146
+2026_10,Kerala Gramin Bank,Regional Rural,73.597573,0.4121464088
+2026_10,Kotak Mahindra Bank,Private,1279.011916,0.2558023832
+2026_10,Maharashtra Gramin Bank,Regional Rural,49.508382,0.5000346582
+2026_10,NSDL Payments Bank,Payments Bank,81.393713,0.162787426
+2026_10,Punjab National Bank,Public Sector,1626.995261,2.9285914698
+2026_10,Punjab and Sind Bank,Public Sector,81.132077,0.7464151084
+2026_10,Rajasthan Gramin Bank,Regional Rural,81.35823,0.626458371
+2026_10,Saraswat Co-operative Bank,Co-operative,39.348977,0.1810052942
+2026_10,South Indian Bank,Private,93.761276,0.1125135312
+2026_10,State Bank of India,Public Sector,7160.288209,78.0471414781
+2026_10,UCO Bank,Public Sector,389.171316,0.1167513948
+2026_10,Union Bank of India,Public Sector,1657.481218,5.6354361412
+2026_10,Yes Bank,Private,189.675426,0.189675426

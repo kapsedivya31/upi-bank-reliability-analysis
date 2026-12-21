@@ -1,0 +1,41 @@
+successor_name,bank_type,early,late,change_pts,improved
+Kerala Gramin Bank,Regional Rural,2.508,0.4676,-2.0404,True
+Karnataka Grameena Bank,Regional Rural,2.7566,1.0427,-1.7139,True
+Jammu & Kashmir Bank,Private,1.9527,0.2547,-1.698,True
+NSDL Payments Bank,Payments Bank,3.0237,1.5445,-1.4792,True
+Jio Payments Bank,Payments Bank,1.6604,0.5776,-1.0828,True
+Bank of India,Public Sector,1.1767,0.3072,-0.8695,True
+Bandhan Bank,Private,1.0503,0.4188,-0.6315,True
+India Post Payments Bank,Payments Bank,0.9872,0.4802,-0.5071,True
+AU Small Finance Bank,Small Finance,0.7026,0.2658,-0.4368,True
+Maharashtra Gramin Bank,Regional Rural,1.9133,1.5906,-0.3226,True
+Fino Payments Bank,Payments Bank,0.6606,0.3961,-0.2645,True
+Karnataka Bank,Private,0.3993,0.1474,-0.252,True
+Airtel Payments Bank,Payments Bank,0.4668,0.2291,-0.2377,True
+State Bank of India,Public Sector,0.5746,0.3617,-0.2128,True
+UCO Bank,Public Sector,0.2936,0.0938,-0.1999,True
+Karur Vysya Bank,Private,0.3675,0.1944,-0.1732,True
+DBS Bank India,Foreign,0.2248,0.1356,-0.0891,True
+Union Bank of India,Public Sector,0.2509,0.1815,-0.0694,True
+Bank of Maharashtra,Public Sector,0.1844,0.133,-0.0514,True
+South Indian Bank,Private,0.1863,0.1392,-0.0471,True
+Axis Bank,Private,0.0452,0.0069,-0.0382,True
+Yes Bank,Private,0.1612,0.126,-0.0353,True
+HDFC Bank,Private,0.0538,0.0259,-0.0279,True
+Federal Bank,Private,0.1348,0.1078,-0.027,True
+Punjab and Sind Bank,Public Sector,1.0786,1.0637,-0.015,True
+IDFC First Bank,Private,0.0743,0.0715,-0.0028,True
+City Union Bank,Private,0.158,0.1577,-0.0004,True
+Kotak Mahindra Bank,Private,0.0774,0.0811,0.0037,False
+Indian Overseas Bank,Public Sector,0.3748,0.3789,0.0041,False
+ICICI Bank,Private,0.0986,0.1425,0.0439,False
+Indian Bank,Public Sector,0.1463,0.1989,0.0526,False
+Bank of Baroda,Public Sector,0.0898,0.1445,0.0547,False
+IndusInd Bank,Private,0.2427,0.2981,0.0554,False
+Canara Bank,Public Sector,0.2846,0.3418,0.0572,False
+IDBI Bank,Private,0.3244,0.3816,0.0572,False
+Rajasthan Gramin Bank,Regional Rural,2.1455,2.2236,0.0781,False
+Saraswat Co-operative Bank,Co-operative,0.3985,0.5689,0.1704,False
+Punjab National Bank,Public Sector,0.2401,0.4252,0.1851,False
+Central Bank of India,Public Sector,0.6508,1.0087,0.3578,False
+ESAF Small Finance Bank,Small Finance,0.5854,1.0122,0.4268,False

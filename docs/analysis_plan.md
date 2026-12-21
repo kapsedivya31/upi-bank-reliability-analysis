@@ -80,3 +80,12 @@ Do bigger banks fail less? This is correlation, not causation.
   pooled rates differ (0.127% vs 0.365%); pooled rates are dominated by a few very large, reliable banks.
 - Larger banks tend to fail less (Spearman rho=-0.52; within Private rho=-0.72). Correlation only.
 - Limits: 1 year, small groups, TD includes NPCI-side issues.
+
+
+## Q3: trend (rules written before running)
+- Question: is the technical decline (TD) rate improving or worsening over time?
+- Scope: remitter side, banks only, fixed panel = banks present in every month.
+- Metric: monthly pooled rate = sum(failed TD) / sum(volume). Never average rates.
+- Comparison: last 12 months vs the 12 months before (same calendar months, so seasonality cancels).
+- Also: Spearman trend, how many panel banks improved, split by bank type.
+- Limit: TD includes NPCI-side issues, so a trend can reflect NPCI changes, not only banks.
