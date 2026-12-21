@@ -89,3 +89,16 @@ Do bigger banks fail less? This is correlation, not causation.
 - Comparison: last 12 months vs the 12 months before (same calendar months, so seasonality cancels).
 - Also: Spearman trend, how many panel banks improved, split by bank type.
 - Limit: TD includes NPCI-side issues, so a trend can reflect NPCI changes, not only banks.
+
+**Q3 result (measured; fixed panel of 40 banks present in all 24 months, Nov 2024 - Oct 2026, remitter side).**
+- Pooled technical decline rate: 0.395% (Nov 2024-Oct 2025) -> 0.283% (Nov 2025-Oct 2026), -28%.
+- Without SBI: 0.331% -> 0.255% (-23%). The fall is not just the biggest bank.
+- 27 of 40 banks improved; every bank type with 2+ panel banks improved.
+- Largest improvers: Kerala Gramin (2.51 -> 0.47), Karnataka Grameena (2.76 -> 1.04), J&K Bank (1.95 -> 0.26).
+- Worsened: ESAF SFB (0.59 -> 1.01), Central Bank of India (0.65 -> 1.01), PNB (0.24 -> 0.43).
+- Oct 2026 spike (0.254% -> 0.458%): SBI 0.38% -> 1.09% explains ~88% of the extra failures
+  (52.5 of 59.4 Mn); India Post 0.21% -> 1.15%. Rates match a public NPCI-based report (SBI 1.09%, India Post 1.15%).
+  Cause unknown (TD includes NPCI-side issues; one 45-min SBI maintenance window announced for 3 Oct).
+- Inferred, not tested: part of the fall is recovery from the Jun-Aug 2025 spike seen in Q1.
+- Limits: panel excludes banks that left the Top-50 (only 4 rural banks qualify); monthly p-values are rough.
+- Scope note: Q1 and Q2 use FY2025-26 (Apr 2025 - Mar 2026), so the Oct 2026 spike does not affect them.

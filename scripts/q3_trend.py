@@ -2,7 +2,8 @@
 Remitter side, banks only, FIXED PANEL (banks present in every month).
 Input : results/q3_panel_bank_month.csv  (from sql/q3_panel_bank_month.sql)
 Output: results/q3_monthly_rate.csv, q3_bank_change.csv, q3_type_change.csv, q3_trend.png
-Rates are always recomputed as sum(failures) / sum(volume), never averaged."""
+Rates are always recomputed as sum(failures) / sum(volume), never averaged.
+robustness checks: (1) is the fall just the biggest bank? (2) what drove the last-month jump?"""
 from pathlib import Path
 
 import matplotlib
@@ -42,6 +43,27 @@ def pooled(d):
 r_early = pooled(df[df.month.isin(early)])
 r_late = pooled(df[df.month.isin(late)])
 print(f"Pooled rate early {r_early:.3f}%  ->  late {r_late:.3f}%  ({(r_late / r_early - 1) * 100:+.1f}%)")
+
+# Check 1: is the fall just the biggest bank?
+top = df.groupby("successor_name").volume_mn.sum().idxmax()
+rest = df[df.successor_name != top]
+print(f"Biggest bank by volume: {top}")
+print(f"With it:    early {pooled(df[df.month.isin(early)]):.3f}% -> late {pooled(df[df.month.isin(late)]):.3f}%")
+print(f"Without it: early {pooled(rest[rest.month.isin(early)]):.3f}% -> late {pooled(rest[rest.month.isin(late)]):.3f}%")
+
+# Check 2: what drove the change in the last month?
+prev, last = months[-2], months[-1]
+a = df[df.month == prev].set_index("successor_name")
+b = df[df.month == last].set_index("successor_name")
+j = pd.DataFrame({
+    "failed_prev": a.failed_td_mn, "failed_last": b.failed_td_mn,
+    "rate_prev": a.failed_td_mn / a.volume_mn * 100,
+    "rate_last": b.failed_td_mn / b.volume_mn * 100,
+})
+j["extra_failed_mn"] = j.failed_last - j.failed_prev
+print(f"\nBiggest contributors to the change {prev} -> {last} (extra failed Mn):")
+print(j.sort_values("extra_failed_mn", ascending=False).head(5).round(3).to_string())
+print(f"Total change in failed: {j.extra_failed_mn.sum():.2f} Mn")
 
 # 3. Trend strength
 rho, p = stats.spearmanr(m.t, m.rate_pct)
