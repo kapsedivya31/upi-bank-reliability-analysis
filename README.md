@@ -2,7 +2,7 @@
 
 **Which banks cause the most UPI payment failures, which types of bank are worst, is it getting better, and what is fixing it worth?**
 
-An analysis of two years of NPCI UPI bank-level statistics (50 banks, Nov 2024 to Oct 2026), written for a fintech or payments app deciding which banks to route payments through. Built with SQL, Python and Excel.
+An analysis of two years of NPCI UPI bank-level statistics (50 banks, Nov 2024 to Oct 2026), written for a payments app's product or operations lead deciding where to focus retry logic, fallbacks and alerts. See [`docs/memo.md`](docs/memo.md). Built with SQL, Python and Excel.
 
 Each finding is tagged **[measured]** (computed from the data), **[inferred]** (a reasoned explanation I did not test) or **[assumed]** (an input I chose and labelled).
 
