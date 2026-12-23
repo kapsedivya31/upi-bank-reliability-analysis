@@ -102,3 +102,31 @@ Do bigger banks fail less? This is correlation, not causation.
 - Inferred, not tested: part of the fall is recovery from the Jun-Aug 2025 spike seen in Q1.
 - Limits: panel excludes banks that left the Top-50 (only 4 rural banks qualify); monthly p-values are rough.
 - Scope note: Q1 and Q2 use FY2025-26 (Apr 2025 - Mar 2026), so the Oct 2026 spike does not affect them.
+
+
+## Q4: rupee recovery model (scenario; measured data plus labelled assumptions)
+
+Question: if banks with a high technical failure rate matched a target rate, how many failed
+payments, and how much payment value, would that recover?
+
+Method (models/upi_rupee_recovery_model.xlsx):
+1. Per bank (FY2025-26, remitter, banks only): avoidable failures = max(0, failed technical attempts - volume x target rate).
+2. Value hit = avoidable failures x average payment value (about Rs 1,301; national table, total value / total volume, FY2025-26).
+3. Never completed = value hit x (1 - retry success rate).
+
+Inputs: MEASURED = bank volumes and failures, average payment value.
+ASSUMED = target rate 0.165% (median private bank, Q2) and retry success 70% (no data).
+
+Results (target 0.165%, retry 70%):
+- 37 of 50 banks are above target. 524.8 Mn of 866.9 Mn failed attempts (60.5%) would not have failed.
+- Value of those payments: Rs 68,279 crore. Never completed after retries: Rs 20,484 crore (scenario, not revenue).
+- Concentrated: top 5 (SBI, Bank of India, India Post Payments Bank, UP Gramin, Central Bank) = 60.8% of
+  avoidable failures; SBI alone 31.8%.
+- By type: Public Sector 61%, Regional Rural 17% (on only 1.6% of volume), Payments Banks 14%, Private 6%.
+- Sensitivity: never-completed value ranges from Rs 3,443 crore (target 0.35%, retry 90%) to
+  Rs 41,629 crore (target 0.10%, retry 50%). The Rs figure is assumption-driven. The avoidable share and
+  who it sits with depend on the target, not on the retry assumption.
+
+Limits: technical declines include NPCI-side issues; one average payment value for all banks; failures are
+attempts and users retry; 7 banks have under 12 months of data (counts undercounted, rates valid);
+this is the value of payments, not revenue.
